@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Principles of Microeconomics",
     "section": "",
-    "text": "Preface\nWelcome to Principles of Microeconomics: An Institutional and Social Science Perspective.\nThis textbook offers an analytical, empirical approach to microeconomic decision-making, price theory, market structures, and policy evaluation. It is structured around the analytical depth of Eric Chiang (Microeconomics: Principles for a Changing World, 5th ed.) and UC Berkeley Econ 1.\nUse the left sidebar navigation to explore individual chapters or press s to initiate full-text keyword searches across the entire volume.",
+    "text": "Preface\nWelcome to Principles of Microeconomics: An Institutional and Social Science Perspective.\nThis textbook offers an analytical, empirical approach to microeconomic decision-making, price theory, market structures, and policy evaluation. It is structured around the analytical depth of Eric Chiang (Microeconomics: Principles for a Changing World, 5th ed.).\nUse the left sidebar navigation to explore individual chapters or press s to initiate full-text keyword searches across the entire volume.\nLooking for the companion volume? Switch to Principles of Macroeconomics or return to the Course Home.",
     "crumbs": [
       "Preface"
     ]
@@ -65,33 +65,55 @@
     ]
   },
   {
-    "objectID": "ch02_ppf.html#the-production-possibilities-frontier-and-efficiency",
-    "href": "ch02_ppf.html#the-production-possibilities-frontier-and-efficiency",
+    "objectID": "ch02_ppf.html#learning-outcomes-and-key-terms",
+    "href": "ch02_ppf.html#learning-outcomes-and-key-terms",
     "title": "2  Chapter 2: The Production Possibilities Frontier & Gains from Trade",
     "section": "",
-    "text": "Conceptual Introduction\nNo economy—not even the wealthiest nation on earth—has enough workers, factories, farmland, and energy to produce unlimited quantities of every good simultaneously. To visualize this society-wide scarcity constraint, economists construct the Production Possibilities Frontier (PPF), a curve showing the maximum combinations of two goods an economy can produce when all available resources and technology are fully and efficiently employed.\nEvery point on or near the PPF reveals a critical truth about how an economy is performing:\n\nProductive Efficiency (Points on the Frontier): The economy is squeezing the maximum possible output from its existing workers and machines. Along the frontier, producing more of Good \\(X\\) is impossible without giving up some of Good \\(Y\\).\nInefficiency (Points Inside the Frontier): The economy is producing below its potential due to unemployed workers, idle factories, or misallocated resources. Moving from an interior point to the frontier allows society to gain more of both goods without any sacrifice.\nUnattainable Output (Points Outside the Frontier): Combinations beyond the boundary cannot be achieved today given current labor, capital, and technology.\n\nBecause societies must choose which point along the frontier best matches citizen preferences, economists also distinguish productive efficiency (producing at lowest possible cost on the curve) from allocative efficiency (choosing the specific point on the curve where marginal social benefit equals marginal social cost, \\(MB = MC\\)).\nReal-World Connection. During the 2020 recession, the U.S. unemployment rate reached \\(14.7\\%\\) in April, its highest seasonally adjusted level in the BLS series dating to 1948, as reported in the U.S. Bureau of Labor Statistics’ The Employment Situation—April 2020 (https://www.bls.gov/news.release/archives/empsit_05082020.htm). In a PPF model, unused workers and capacity are represented by a point inside the frontier; the diagram is conceptual rather than a measured location. Wartime conversion of civilian production to military production is another illustration: at full use of resources, shifting output toward one good requires sacrificing some of another.\n\n\nVisual Representation\nFigure 1 illustrates a bowed-out Production Possibilities Frontier comparing clean-energy wind turbines (\\(X\\)) against commercial cargo ships (\\(Y\\)), marking efficient, inefficient, and unattainable allocations.\n\n\n\n\n\n\nNoteClear It Up: Productive Efficiency vs. Allocative Efficiency\n\n\n\nEvery single point on the PPF is productively efficient because no resources are wasted. However, only one specific point on the PPF is allocatively efficient—the mix of goods society actually wants most (\\(MB = MC\\)). Producing \\(100\\%\\) left-handed baseball gloves and zero right-handed gloves is productively efficient if no leather is wasted, yet completely allocatively inefficient!\n\n\n\n\n\nFigure 1. The Production Possibilities Frontier. Points \\(B\\) and \\(C\\) lie on the frontier and represent full employment and productive efficiency. Point \\(U\\) lies inside the frontier (idle resources), while point \\(N\\) is currently unattainable.\n\n\n\n\nMathematical Foundation\nAlong a linear PPF connecting vertical intercept \\(Y_{\\max}\\) and horizontal intercept \\(X_{\\max}\\), the Marginal Rate of Transformation (\\(MRT\\))—the opportunity cost of producing one additional unit of \\(X\\)—is the absolute slope of the line:\n\\[\nMRT = \\left|\\frac{\\Delta Y}{\\Delta X}\\right| = \\frac{Y_{\\max}}{X_{\\max}}\n\\]\nWorked Problem: A small island nation can produce a maximum of \\(200\\) tons of mangoes per month if it devotes all labor to farming, or \\(50\\) fishing boats per month if it devotes all labor to boatbuilding. Assuming a linear PPF with constant opportunity cost:\n\nWrite the equation of the island’s PPF with mangoes (\\(M\\)) on the vertical axis and boats (\\(B\\)) on the horizontal axis.\nCalculate the opportunity cost of building \\(1\\) fishing boat and the opportunity cost of harvesting \\(1\\) ton of mangoes.\nDetermine whether the bundle \\((B = 30, M = 90)\\) is efficient, inefficient, or unattainable.\n\nStep-by-Step Breakdown:\n\nWrite the Linear PPF Equation: The vertical intercept is \\(M_{\\max} = 200\\) and the horizontal intercept is \\(B_{\\max} = 50\\). The slope is \\(-\\frac{200}{50} = -4\\):\n\n\\[\nM = 200 - 4B\n\\]\n\nCompute Opportunity Costs:\n\n\\[\n\\text{Opportunity Cost of } 1 \\text{ Boat} = \\frac{200\\text{ mangoes}}{50\\text{ boats}} = \\mathbf{4\\text{ tons of mangoes}}\n\\]\n\\[\n\\text{Opportunity Cost of } 1 \\text{ Ton of Mangoes} = \\frac{50\\text{ boats}}{200\\text{ mangoes}} = \\mathbf{0.25\\text{ fishing boats}}\n\\]\n\nEvaluate Bundle \\((B = 30, M = 90)\\): Plug \\(B = 30\\) into the PPF equation to find the maximum possible mango output:\n\n\\[\nM_{\\text{frontier}} = 200 - 4(30) = 200 - 120 = 80\\text{ tons of mangoes}\n\\]\nBecause \\(90 &gt; 80\\), the bundle \\((30, 90)\\) lies outside the frontier and is unattainable.\nConclusion: Building \\(30\\) boats leaves only enough resources to harvest \\(80\\) tons of mangoes, so producing \\(90\\) tons is impossible without new technology or more workers.",
+    "text": "Construct and interpret a Production Possibilities Frontier (PPF) to distinguish productively efficient, inefficient, and unattainable output combinations.\nCalculate opportunity costs from linear equations and discrete production schedules, and explain why imperfect factor adaptability generates the Law of Increasing Opportunity Cost.\nIdentify the drivers of outward PPF shifts (capital accumulation, labor growth, human capital, and technological progress).\nDistinguish absolute advantage from comparative advantage, establish valid Terms of Trade (\\(TOT\\)) bounds, and prove how trade shifts the Consumption Possibilities Frontier (\\(CPF\\)) outside the domestic PPF.\n\n\n\n\n\n\n\n\nTipBring It Home: Why Doesn’t California Grow All Its Own Coffee or Build Every Laptop?\n\n\n\nCalifornia possesses some of the most productive farmland, engineering talent, and venture capital in the world. Technically, California farms could grow coffee beans in climate-controlled greenhouses, and California factories could assemble every smartphone and laptop sold in the state. Yet California imports virtually all of its coffee from Latin America and consumer electronics from East Asia, while exporting almonds, wine, software, and advanced semiconductor designs. The Production Possibilities Frontier and the principle of comparative advantage explain why doing everything yourself—even when you are good at it—makes everyone poorer.",
     "crumbs": [
       "Foundations of Market Analysis",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Chapter 2: The Production Possibilities Frontier & Gains from Trade</span>"
     ]
   },
   {
-    "objectID": "ch02_ppf.html#law-of-increasing-opportunity-cost-and-economic-growth",
-    "href": "ch02_ppf.html#law-of-increasing-opportunity-cost-and-economic-growth",
+    "objectID": "ch02_ppf.html#scarcity-productive-efficiency-and-the-ppf-model",
+    "href": "ch02_ppf.html#scarcity-productive-efficiency-and-the-ppf-model",
     "title": "2  Chapter 2: The Production Possibilities Frontier & Gains from Trade",
-    "section": "2.2 Law of Increasing Opportunity Cost and Economic Growth",
-    "text": "2.2 Law of Increasing Opportunity Cost and Economic Growth\n\nConceptual Introduction\nWhy is the PPF in Figure 1 bowed outward (concave to the origin) rather than drawn as a straight line? Because economic resources are not equally suited to producing every good. Farmland in California’s Central Valley is extraordinarily productive for growing almonds and tomatoes, whereas software engineers in Silicon Valley are specialized in writing code.\nWhen an economy first begins shifting resources out of agriculture and into software, it transfers the least fertile farmland and the most tech-savvy workers first—giving up very few crops for a huge gain in software. However, as society pushes further toward producing almost exclusively software, it must eventually pull prime agricultural land and veteran farmers out of farming, causing crop output to plummet for only a tiny gain in code. This universal pattern is the Law of Increasing Opportunity Cost: as production of one good expands, the opportunity cost of producing each additional unit rises.\nOver time, an economy can break through its existing frontier via economic growth—an outward shift of the entire PPF. Economic growth is driven by three engines: (1) expanding the capital stock through investment in machines and infrastructure (capital deepening), (2) growing the labor force or improving worker skills (human capital), and (3) advancing technology.\nReal-World Connection. A semiconductor fabrication plant requires land, skilled labor, equipment, and electricity that could have been used elsewhere while the plant is built. If the completed facility adds productive capacity, this investment can expand future production possibilities; the scale of that effect depends on the resources invested and the facility’s productivity.\n\n\nVisual Representation\nFigure 2 illustrates how prioritizing capital goods investment today shifts the entire PPF outward tomorrow, expanding future production possibilities.\n\n\n\nFigure 2. Economic Growth Shifts the PPF Outward. Investing in physical capital, human capital, and technological innovation expands an economy’s productive capacity from the 2026 frontier to the 2036 frontier.\n\n\n\n\nMathematical Foundation\nAlong a curved PPF, the opportunity cost between two discrete points \\((X_1, Y_1)\\) and \\((X_2, Y_2)\\) is computed by dividing the vertical drop in \\(Y\\) by the horizontal gain in \\(X\\):\n\\[\n\\text{Opportunity Cost of } X \\text{ over interval} = \\left|\\frac{Y_2 - Y_1}{X_2 - X_1}\\right|\n\\]\nWorked Problem: An economy produces solar panels (\\(X\\)) and electric buses (\\(Y\\)) along a bowed-out PPF with the following efficient production combinations:\n\nPoint A: \\(0\\) solar panels, \\(100\\) electric buses\nPoint B: \\(20\\) solar panels, \\(90\\) electric buses\nPoint C: \\(40\\) solar panels, \\(65\\) electric buses\nPoint D: \\(60\\) solar panels, \\(0\\) electric buses\n\nCalculate the per-unit opportunity cost of producing solar panels as the economy moves from \\(A \\to B\\), from \\(B \\to C\\), and from \\(C \\to D\\).\nStep-by-Step Breakdown:\n\nInterval \\(A \\to B\\):\n\n\\[\n\\text{Opportunity Cost} = \\left|\\frac{90 - 100}{20 - 0}\\right| = \\frac{10}{20} = \\mathbf{0.50\\text{ buses per solar panel}}\n\\]\n\nInterval \\(B \\to C\\):\n\n\\[\n\\text{Opportunity Cost} = \\left|\\frac{65 - 90}{40 - 20}\\right| = \\frac{25}{20} = \\mathbf{1.25\\text{ buses per solar panel}}\n\\]\n\nInterval \\(C \\to D\\):\n\n\\[\n\\text{Opportunity Cost} = \\left|\\frac{0 - 65}{60 - 40}\\right| = \\frac{65}{20} = \\mathbf{3.25\\text{ buses per solar panel}}\n\\]\nConclusion: Per-unit opportunity cost rises from \\(0.50 \\to 1.25 \\to 3.25\\) buses per panel, confirming the Law of Increasing Opportunity Cost.\n\n\n\n\n\n\nNoteOptional Advanced Section: Calculus of Concave PPFs\n\n\n\nNote for Economics Majors and Quantitative Students: Suppose a bowed-out PPF is described by the quadratic equation \\(Y = 100 - \\frac{1}{4}X^2\\) for \\(X \\in [0, 20]\\). The instantaneous Marginal Rate of Transformation (\\(MRT\\)) is the absolute value of the first derivative:\n\\[\nMRT(X) = \\left|\\frac{dY}{dX}\\right| = \\frac{1}{2}X\n\\]\nBecause the second derivative of \\(MRT(X)\\) with respect to \\(X\\) is \\(\\frac{d(MRT)}{dX} = \\frac{1}{2} &gt; 0\\), opportunity cost strictly increases with \\(X\\) at every point along the frontier.",
+    "section": "2.1 Scarcity, Productive Efficiency, and the PPF Model",
+    "text": "2.1 Scarcity, Productive Efficiency, and the PPF Model\n\nConceptual Introduction\nIn Chapter 1, we saw how an individual student allocates a fixed weekly budget between two goods. Now we zoom out to an entire economy. Every society faces scarcity: its productive inputs—land and natural resources, labor hours, physical capital (machinery, factories, servers), and entrepreneurial ability—are finite at any moment in time. Because resources are limited, producing more of one good requires diverting inputs away from producing something else. Economists capture this fundamental trade-off with the Production Possibilities Frontier (PPF), a curve showing the maximum combinations of two goods or services an economy can produce when all available resources are fully employed using current technology (holding resource supplies and technology fixed, ceteris paribus).\nThe PPF divides all conceivable production bundles into three distinct zones. Any combination lying on the frontier represents productive efficiency: the economy is squeezing the maximum possible output from its existing inputs, so it is impossible to produce more of one good without giving up some of the other. Any combination lying inside the frontier is attainable but productively inefficient, meaning resources are sitting idle (such as unemployed workers during a recession) or are misallocated across industries. Finally, any combination lying outside the frontier is currently unattainable given existing factor supplies and technology.\nCrucially, reaching the frontier is only half of the economic problem. While every point on the PPF is productively efficient, society must still choose which specific point along the curve best satisfies human wants—a criterion known as allocative efficiency. Moving from one efficient point on the PPF to another requires paying an explicit opportunity cost: the quantity of Good \\(Y\\) that must be forgone to obtain additional units of Good \\(X\\).\n\n\n\n\n\n\nNoteClear It Up: Productive Efficiency vs. Allocative Efficiency\n\n\n\n\nProductive Efficiency means operating on the PPF—producing goods at the lowest possible resource cost without wasting inputs. Every point on the PPF is productively efficient.\nAllocative Efficiency means choosing the single point on the PPF that society values most (where marginal benefit equals marginal cost, \\(MB = MC\\)). An economy producing millions of unwanted cassette tapes at full capacity is productively efficient, yet allocatively inefficient.\n\n\n\n\n\nVisual Representation\nFigure 1 illustrates a simplified linear Production Possibilities Frontier for an economy allocating fixed resources between Electric Vehicles (\\(X\\)) and Grid Battery Packs (\\(Y\\)), under the simplifying assumption that resources are equally adaptable between both industries (generating a constant opportunity cost).\n\n\n\nFigure 1. Linear Production Possibilities Frontier. Point \\(A\\) lies on the frontier and achieves productive efficiency; point \\(U\\) lies inside the frontier with underutilized capacity; point \\(W\\) lies outside the frontier and cannot be reached with current resources.\n\n\n\n\n\n\n\n\nTipReal-World Application: Land and Grid Allocation in California’s Central Valley\n\n\n\nCalifornia’s Central Valley illustrates a concrete PPF trade-off between utility-scale solar power generation and irrigated specialty agriculture (such as almonds, tomatoes, and pistachios). Both activities compete for flat, sun-drenched acreage, senior water allocations, and high-voltage transmission interconnection capacity. During drought years or transmission bottlenecks, idling farmland without installing solar panels leaves the regional economy at an interior point like \\(U\\), forfeiting both farm output and clean electricity. Conversely, converting retired agricultural acreage into solar-plus-storage installations moves the region along its frontier toward higher clean-energy output, whereas simultaneously expanding irrigated acreage and solar capacity beyond available water and grid limits (point \\(W\\)) is physically impossible without new desalination or transmission infrastructure.\n\n\n\n\nMathematical Foundation\nWhen resources are equally suited to producing both goods, the PPF is a straight line with a constant slope. Suppose an economy’s resource constraint between Electric Vehicles (\\(X\\), in thousands) and Battery Packs (\\(Y\\), in thousands) is given by:\n\\[\n2X + Y = 100 \\quad \\Longleftrightarrow \\quad Y = 100 - 2X\n\\]\nHere, the vertical intercept (\\(X = 0 \\implies Y = 100\\)) shows maximum battery production (\\(100\\) thousand packs), and the horizontal intercept (\\(Y = 0 \\implies X = 50\\)) shows maximum vehicle production (\\(50\\) thousand vehicles). The magnitude of the slope measures the constant opportunity cost of producing \\(1\\) additional unit of \\(X\\):\n\\[\n\\text{Opportunity Cost of } 1X = \\left|\\frac{\\Delta Y}{\\Delta X}\\right| = 2 \\text{ battery packs per electric vehicle}\n\\]\n(Equivalently, \\(2\\) thousand battery packs per thousand electric vehicles.) Conversely, gaining \\(1\\) battery pack requires sacrificing \\(\\frac{1}{2} = 0.5\\) electric vehicles.",
     "crumbs": [
       "Foundations of Market Analysis",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Chapter 2: The Production Possibilities Frontier & Gains from Trade</span>"
     ]
   },
   {
-    "objectID": "ch02_ppf.html#comparative-advantage-and-gains-from-trade",
-    "href": "ch02_ppf.html#comparative-advantage-and-gains-from-trade",
+    "objectID": "ch02_ppf.html#the-law-of-increasing-opportunity-cost-and-economic-growth",
+    "href": "ch02_ppf.html#the-law-of-increasing-opportunity-cost-and-economic-growth",
     "title": "2  Chapter 2: The Production Possibilities Frontier & Gains from Trade",
-    "section": "2.3 Comparative Advantage and Gains from Trade",
-    "text": "2.3 Comparative Advantage and Gains from Trade\n\nConceptual Introduction\nWhy do individuals, cities, and nations specialize in specific careers or industries and trade with one another instead of producing everything themselves? In 1817, economist David Ricardo proved that mutually beneficial trade does not require being the most productive producer in the world. Instead, trade is governed by comparative advantage.\nTo see why, keep two concepts strictly separate:\n\nAbsolute Advantage: The ability to produce a larger quantity of a good using the same amount of inputs (or the same output using fewer labor hours).\nComparative Advantage: The ability to produce a good at a lower domestic opportunity cost than a trading partner.\n\nEven if one person or country holds an absolute advantage in every activity, it is mathematically impossible for one party to have a comparative advantage in both goods (unless their opportunity costs are identical). When each party specializes in the good where its opportunity cost is lower and trades at a mutually agreeable Terms of Trade (\\(TOT\\)), each gains access to consumption bundles beyond its domestic PPF. The expanded choice set allows each party to choose a bundle it prefers to its autarky bundle.\nReal-World Connection. The contrast between technology firms in Silicon Valley and agricultural production in the Central Valley offers a local illustration of specialization. Whether either region has a comparative advantage in a particular good depends on its opportunity cost, not simply on its reputation or absolute output.\n\n\nVisual Representation\nFigure 3 shows Region A’s domestic PPF and its consumption possibilities frontier when it can trade at 2 tons of wheat per semiconductor.\n\n\n\nFigure 3. Trade expands Region A’s feasible consumption set. After specializing in semiconductors, Region A exports 10 units for 20 tons of wheat at a terms of trade of 2 tons per semiconductor; the resulting bundle lies outside its domestic PPF.\n\n\n\n\nMathematical Foundation\nFor trade between Region A and Region B to benefit both sides, the Terms of Trade (\\(TOT\\)) for \\(1\\) unit of Good \\(X\\) must settle strictly between their two domestic opportunity costs:\n\\[\n\\text{Opportunity Cost of } X \\text{ in Region A} &lt; TOT &lt; \\text{Opportunity Cost of } X \\text{ in Region B}\n\\]\nWorked Problem: In a single workday, Region A can produce either \\(40\\) units of semiconductors (\\(X\\)) or \\(40\\) tons of wheat (\\(Y\\)). Region B can produce either \\(10\\) units of semiconductors (\\(X\\)) or \\(30\\) tons of wheat (\\(Y\\)).\n\nIdentify which region holds the absolute advantage in each good.\nCalculate domestic opportunity costs and identify comparative advantage.\nVerify that a Terms of Trade of \\(1\\text{ semiconductor} = 2\\text{ tons of wheat}\\) benefits both regions if Region A trades \\(10\\) semiconductors to Region B.\n\nStep-by-Step Breakdown:\n\nDetermine Absolute Advantage: Region A produces more semiconductors (\\(40 &gt; 10\\)) and more wheat (\\(40 &gt; 30\\)), so Region A holds the absolute advantage in both goods.\nCalculate Domestic Opportunity Costs:\nRegion A: One semiconductor costs \\(\\frac{40}{40}=1\\) ton of wheat; one ton of wheat costs \\(\\frac{40}{40}=1\\) semiconductor.\nRegion B: One semiconductor costs \\(\\frac{30}{10}=3\\) tons of wheat; one ton of wheat costs \\(\\frac{10}{30}=\\frac{1}{3}\\) semiconductor.\n\nComparing opportunity costs:\n\nRegion A has comparative advantage in semiconductors because \\(1 &lt; 3\\) tons of wheat per semiconductor.\nRegion B has comparative advantage in wheat because \\(\\frac{1}{3} &lt; 1\\) semiconductor per ton of wheat.\nVerify Gains at \\(TOT = 2\\text{ tons of wheat per semiconductor}\\):\nRegion A specializes in semiconductors and produces \\((40\\ X,0\\ Y)\\). It exports \\(10\\ X\\) and imports \\(10 \\times 2=20\\ Y\\), consuming \\((30\\ X,20\\ Y)\\). Its comparison bundle \\((30\\ X,10\\ Y)\\) is feasible on its domestic PPF, so trade makes 10 more tons of wheat available at the same semiconductor consumption.\nRegion B specializes in wheat and produces \\((0\\ X,30\\ Y)\\). It imports \\(10\\ X\\) and exports \\(10 \\times 2=20\\ Y\\), consuming \\((10\\ X,10\\ Y)\\). Its comparison bundle \\((10\\ X,0\\ Y)\\) is feasible on its domestic PPF, so trade makes 10 more tons of wheat available at the same semiconductor consumption.\n\nConclusion: The terms of trade (\\(2\\) tons of wheat per semiconductor) lie between Region A’s opportunity cost (\\(1\\) ton) and Region B’s (\\(3\\) tons). Given the stated comparison bundles and the assumption that more of a good is preferred to less, each region can gain 10 tons of wheat at the same semiconductor consumption. The trade bundles lie beyond each region’s domestic PPF.",
+    "section": "2.2 The Law of Increasing Opportunity Cost and Economic Growth",
+    "text": "2.2 The Law of Increasing Opportunity Cost and Economic Growth\n\nConceptual Introduction\nWhile a straight-line PPF is useful for building intuition, real-world production frontiers bow outward—meaning they are concave to the origin. This curvature reflects the Law of Increasing Opportunity Cost: as an economy expands production of one good, the opportunity cost of producing each additional unit rises. Why does this happen? Productive resources are not identical; they exhibit imperfect factor adaptability. Certain parcels of land, specialized machines, and worker skill sets are naturally suited to one industry and poorly suited to another.\nWhen an economy begins shifting resources out of Good \\(Y\\) (say, agricultural grain) and into Good \\(X\\) (say, autonomous drones), rational managers first reassign the inputs best adapted to drone manufacturing—such as robotics engineers and precision electronics technicians—while leaving fertile farmland untouched. Initially, drone output rises substantially while grain output barely dips. However, as drone production expands further, the economy must pull in workers and land progressively less suited to aerospace assembly and far more productive in farming, causing the grain sacrificed per additional drone to escalate sharply.\nOver longer time horizons, the PPF is not static. Economic growth occurs when an economy expands its productive capacity, shifting the entire PPF outward so previously unattainable bundles become feasible. Four primary forces drive outward PPF shifts: (1) physical capital accumulation (building new factories, power grids, and computing clusters), (2) labor force growth, (3) human capital investment (education, vocational training, and public health), and (4) technological innovation that raises total factor productivity. Notably, an economy that devotes a larger share of current resources to capital goods rather than immediate consumption will experience faster outward PPF expansion in future years.\n\n\n\n\n\n\nNoteClear It Up: Economic Recovery vs. Long-Run Economic Growth\n\n\n\n\nMoving from Inside the PPF Toward the Frontier represents short-run recovery—putting unemployed workers and idle factories back to work. The economy’s productive capacity has not expanded; utilization has simply improved.\nShifting the Entire PPF Outward represents long-run economic growth—expanding the economy’s maximum productive potential through new capital, a larger or better-trained workforce, or improved technology.\n\n\n\n\n\nVisual Representation\nFigure 2 shows how equal \\(2\\)-thousand-unit increases in drone production (\\(X\\)) require progressively larger sacrifices of grain (\\(Y\\)) along a bowed-out PPF. Figure 3 contrasts a broad outward expansion from economy-wide capital and technology growth with a sector-biased technological breakthrough in Good \\(X\\).\n\n\n\nFigure 2. Law of Increasing Opportunity Cost. Moving from \\(B\\) to \\(C\\) gains \\(2\\) thousand drones at a cost of \\(12\\) thousand tons of grain (\\(6\\) tons per drone), whereas moving from \\(D\\) to \\(E\\) gains \\(2\\) thousand drones at a cost of \\(28\\) thousand tons of grain (\\(14\\) tons per drone).\n\n\n\n\n\nFigure 3. Dynamic Shifts of the Production Possibilities Frontier. Panel (a) shows an economy-wide expansion in resources or general-purpose technology shifting both intercepts outward; Panel (b) shows productivity gains specific to Good \\(X\\) rotating the horizontal intercept outward.\n\n\n\n\n\n\n\n\nTipReal-World Application: AI Data Center Buildout vs. Consumer Electronics and Grid Capacity\n\n\n\nRapid expansion of artificial intelligence infrastructure illustrates both increasing opportunity cost in the short run and outward frontier shifts in the long run. Semiconductor cleanrooms, high-bandwidth memory fabs, and electrical transformers cannot be built overnight. Reallocating existing wafer capacity and electrical engineers from smartphones and automotive chips into AI server clusters initially taps flexible capacity, but pushing further forces manufacturers to cannibalize specialized industrial lines—sharply driving up the opportunity cost of each additional server rack. Over a multi-year horizon, however, constructing new fabrication plants, training electrical engineers, and deploying next-generation chip lithography expands the economy’s overall capacity, shifting \\(\\text{PPF}_0\\) outward to \\(\\text{PPF}_1\\).\n\n\n\n\nMathematical Foundation\nTable~\\(\\ref{tab:increasing_oc}\\) records the discrete production schedule plotted in Figure 2, generated by the concave frontier \\(Y = 100 - X^2\\) for \\(0 \\le X \\le 10\\) (where \\(X\\) is measured in thousands of drones and \\(Y\\) in thousand tons of grain). Over any discrete interval from \\((X_1, Y_1)\\) to \\((X_2, Y_2)\\), the per-unit opportunity cost of Good \\(X\\) is:\n\\[\n\\text{Per-Unit Opportunity Cost of } X = \\left|\\frac{\\Delta Y}{\\Delta X}\\right| = \\frac{|Y_2 - Y_1|}{X_2 - X_1}\n\\]\nBecause both the numerator (\\(\\Delta Y\\), thousand tons) and denominator (\\(\\Delta X\\), thousand drones) are measured in thousands, the factor of \\(1{,}000\\) cancels, giving the opportunity cost directly in tons of grain per drone.",
+    "crumbs": [
+      "Foundations of Market Analysis",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Chapter 2: The Production Possibilities Frontier & Gains from Trade</span>"
+    ]
+  },
+  {
+    "objectID": "ch02_ppf.html#specialization-ricardian-comparative-advantage-and-gains-from-trade",
+    "href": "ch02_ppf.html#specialization-ricardian-comparative-advantage-and-gains-from-trade",
+    "title": "2  Chapter 2: The Production Possibilities Frontier & Gains from Trade",
+    "section": "2.3 Specialization, Ricardian Comparative Advantage, and Gains from Trade",
+    "text": "2.3 Specialization, Ricardian Comparative Advantage, and Gains from Trade\n\nConceptual Introduction\nIf every household or region tried to produce everything it consumed in isolation—a state economists call autarky—consumption would be strictly trapped on or inside its own domestic PPF. Yet in reality, individuals, regions, and nations specialize in a narrow range of activities and trade for everything else. Economist David Ricardo proved in 1817 that trade creates mutual gains not because one partner is better at everything, but because trading partners differ in their relative opportunity costs.\nTo see why, we must separate two concepts that people frequently confuse. A producer has an absolute advantage in a good if it can produce more total output of that good using the same resources (or the same output using fewer inputs). By contrast, a producer has a comparative advantage in a good if it can produce that good at a lower domestic opportunity cost than its trading partner. Because opportunity cost is a ratio (\\(\\left|\\Delta Y / \\Delta X\\right|\\)), it is mathematically impossible for one producer to have a comparative advantage in both goods unless their domestic opportunity costs are identical.\nWhen each region specializes in the good where it holds a comparative advantage and trades at a mutually agreed exchange price—the Terms of Trade (\\(TOT\\))—both partners can consume combinations of goods that lie strictly outside their domestic PPFs. In graphical terms, specialization and trade pivot a region’s Consumption Possibilities Frontier (\\(CPF\\)) outward above its autarky PPF, generating net welfare gains for both sides. (The standard Ricardian model makes three simplifying assumptions: constant domestic opportunity costs along linear PPFs, full employment of resources in both regions, and zero transportation or tariff costs.)\n\n\n\n\n\n\nNoteClear It Up: Terms of Trade (\\(TOT\\)) Rule & Absolute Advantage Misconception\n\n\n\nMutually beneficial trade occurs if and only if the Terms of Trade (\\(TOT\\), expressed as units of Good \\(Y\\) exchanged per \\(1\\) unit of Good \\(X\\)) settle strictly between both regions’ domestic opportunity costs:\n\\[\n\\left|\\frac{\\Delta Y}{\\Delta X}\\right|_{\\text{Exporter of } X} &lt; TOT &lt; \\left|\\frac{\\Delta Y}{\\Delta X}\\right|_{\\text{Importer of } X}\n\\]\nEven if a high-productivity nation holds an absolute advantage in every single industry (producing more output per worker in both \\(X\\) and \\(Y\\)), it still gains from trade by specializing in the sector where its productivity edge is largest—and therefore its domestic opportunity cost is lowest.\n\n\n\n\nVisual Representation\nFigure 4 illustrates Ricardian specialization and gains from trade between two regions—NorCal and SoCal—producing Microchips (\\(X\\)) and Avocados (\\(Y\\)). By specializing in its comparative-advantage good and trading at \\(TOT = 3\\) million crates of avocados per million microchips, each region reaches a post-trade consumption bundle (\\(T^*\\)) strictly beyond its domestic autarky frontier.\n\n\n\nFigure 4. Ricardian Specialization and the Consumption Possibilities Frontier (\\(CPF\\)). Trading at \\(TOT = 3Y\\text{ per }1X\\) pivots both regions’ Consumption Possibilities Frontiers strictly outside their domestic PPFs, allowing both \\(T^*_N\\) and \\(T^*_S\\) to exceed autarky consumption in both goods.\n\n\n\n\n\n\n\n\nTipReal-World Application: Semiconductor Design vs. Advanced Packaging Supply Chains\n\n\n\nModern semiconductor production splits cleanly along comparative advantage lines. Silicon Valley engineering clusters possess deep ecosystems of chip architects and electronic design automation (EDA) software, giving them a low opportunity cost in logic and AI processor design. Meanwhile, East Asian manufacturing hubs possess dense networks of precision cleanrooms, substrate suppliers, and assembly technicians, giving them a much lower opportunity cost in wafer fabrication and advanced chip packaging. Rather than each region attempting to build an isolated end-to-end supply chain in autarky, firms design chips in California, fabricate and package them abroad, and trade completed processors—expanding global computing power far beyond what either region could achieve alone.\n\n\n\n\nMathematical Foundation\nConsider two regions, NorCal and SoCal, each with fixed annual resources capable of producing Microchips (\\(X\\), in millions) and Avocados (\\(Y\\), in millions) along linear PPFs:\n\nNorCal PPF: \\(Y = 80 - 2X\\) (maximum \\(40\\text{M}\\) chips if \\(Y = 0\\), or \\(80\\text{M}\\) crates of avocados if \\(X = 0\\)).\nSoCal PPF: \\(Y = 120 - 4X\\) (maximum \\(30\\text{M}\\) chips if \\(Y = 0\\), or \\(120\\text{M}\\) crates of avocados if \\(X = 0\\)).\n\n\n\n\n\n\n\nTipBring It Home: Why Specialization Beats Self-Sufficiency\n\n\n\nReturning to our opening question: California does not grow its own coffee or assemble every laptop because doing so would force the state to pull scarce land, water, and engineering talent out of sectors where its comparative advantage is highest. By specializing in high-value agriculture, software, and chip design and trading with partners that have lower relative opportunity costs in coffee cultivation and hardware assembly, California pushes its Consumption Possibilities Frontier outward—obtaining more total goods than autarky could ever deliver.",
+    "crumbs": [
+      "Foundations of Market Analysis",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Chapter 2: The Production Possibilities Frontier & Gains from Trade</span>"
+    ]
+  },
+  {
+    "objectID": "ch02_ppf.html#check-your-understanding",
+    "href": "ch02_ppf.html#check-your-understanding",
+    "title": "2  Chapter 2: The Production Possibilities Frontier & Gains from Trade",
+    "section": "Check Your Understanding",
+    "text": "Check Your Understanding\n\nConceptual: Explain why an economy operating inside its PPF does not face an opportunity cost when expanding production of both goods simultaneously, whereas an economy operating on its PPF always faces an opportunity cost.\nLinear PPF Analysis: An economy’s PPF between Cloud Servers (\\(X\\)) and Medical Scanners (\\(Y\\)) is given by \\(Y = 60 - 3X\\).\nWhat is the opportunity cost of producing \\(1\\) Cloud Server? What is the opportunity cost of producing \\(1\\) Medical Scanner?\nDetermine whether bundles \\((12, 24)\\), \\((10, 25)\\), and \\((15, 20)\\) are efficient, inefficient, or unattainable.\nComparative Advantage & Trade: Country Alpha can produce either \\(50\\) tons of Steel (\\(X\\)) or \\(100\\) tons of Wheat (\\(Y\\)) along a linear PPF. Country Beta can produce either \\(40\\) tons of Steel (\\(X\\)) or \\(40\\) tons of Wheat (\\(Y\\)) along a linear PPF.\nWhich country has the absolute advantage in Steel? Which has the comparative advantage in Steel?\nState the range of mutually beneficial Terms of Trade (\\(TOT\\)) for \\(1\\) ton of Steel in terms of Wheat.\nIf both countries specialize completely and trade \\(18\\) tons of Steel for \\(27\\) tons of Wheat (\\(TOT = 1.5\\)), calculate each country’s post-trade consumption bundle and compare it to autarky bundles \\(A_{\\text{Alpha}}(15, 70)\\) and \\(A_{\\text{Beta}}(20, 20)\\).\n\n\nWorked Solutions\n\nInside the PPF, idle or misallocated resources exist; putting unemployed inputs to work increases output of both goods without requiring sacrifices elsewhere. On the PPF, all resources are fully and efficiently employed, so expanding one sector requires withdrawing inputs from the other.\n(a) \\(\\text{OC}_{1X} = 3\\) Medical Scanners; \\(\\text{OC}_{1Y} = \\frac{1}{3}\\) Cloud Servers. (b) At \\(X = 12\\), \\(Y_{\\max} = 60 - 3(12) = 24 \\implies (12, 24)\\) is efficient; at \\(X = 10\\), \\(Y_{\\max} = 30 &gt; 25 \\implies (10, 25)\\) is inefficient; at \\(X = 15\\), \\(Y_{\\max} = 15 &lt; 20 \\implies (15, 20)\\) is unattainable.\n(a) Alpha has absolute advantage in both (\\(50 &gt; 40\\) Steel; \\(100 &gt; 40\\) Wheat). Opportunity cost of \\(1\\) Steel: Alpha \\(= \\frac{100}{50} = 2\\) Wheat; Beta \\(= \\frac{40}{40} = 1\\) Wheat. Beta has comparative advantage in Steel (\\(1 &lt; 2\\)), and Alpha has comparative advantage in Wheat (\\(0.5 &lt; 1\\)). (b) \\(1\\text{ ton Wheat} &lt; TOT_{1\\text{ Steel}} &lt; 2\\text{ tons Wheat}\\). (c) Beta specializes in Steel \\((40, 0)\\), exports \\(18\\) Steel for \\(27\\) Wheat, and consumes \\((22, 27)\\)—gaining \\(+2\\) tons of Steel and \\(+7\\) tons of Wheat over autarky \\((20, 20)\\), and lying \\(9\\) tons of Wheat outside Beta’s autarky PPF (\\(Y_{\\text{PPF}}(22) = 40 - 22 = 18 &lt; 27\\)). Alpha specializes in Wheat \\((0, 100)\\), exports \\(27\\) Wheat for \\(18\\) Steel, and consumes \\((18, 73)\\)—gaining \\(+3\\) tons of Steel and \\(+3\\) tons of Wheat over autarky \\((15, 70)\\), and lying \\(9\\) tons of Wheat outside Alpha’s autarky PPF (\\(Y_{\\text{PPF}}(18) = 100 - 2(18) = 64 &lt; 73\\)).",
     "crumbs": [
       "Foundations of Market Analysis",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Chapter 2: The Production Possibilities Frontier & Gains from Trade</span>"
@@ -136,17 +158,6 @@
     "title": "3  Chapter 3: Supply, Demand, and Market Equilibrium",
     "section": "3.3 Market Equilibrium and Comparative Statics",
     "text": "3.3 Market Equilibrium and Comparative Statics\n\nConceptual Introduction\nWhen buyers and sellers interact freely, the market converges toward market equilibrium—the unique price \\(P^*\\) where quantity demanded equals quantity supplied (\\(Q_d = Q_s\\)). At any price above \\(P^*\\), sellers produce more than buyers want to purchase, creating a surplus (excess supply) that pressures sellers to cut prices. At any price below \\(P^*\\), buyers want more units than sellers offer, creating a shortage (excess demand) that bids prices upward. Only at \\((Q^*, P^*)\\) does the market clear with zero upward or downward pressure on price.\nTo predict how equilibrium responds when real-world events disturb the market—an exercise called comparative statics—follow a strict three-step protocol: (1) identify whether the event shifts Demand, Supply, or both; (2) determine the direction of the shift (rightward or leftward); and (3) compare the new intersection \\((Q_2^*, P_2^*)\\) against the original equilibrium \\((Q_1^*, P_1^*)\\). When both curves shift simultaneously, one outcome variable moves unambiguously while the other becomes ambiguous unless we know which shift is larger. Table~\\(\\ref{tab:comparative_statics}\\) summarizes all eight single and simultaneous shift cases.\n\n\nVisual Representation\nFigure 3 shows initial equilibrium \\(E_1^*(20, \\$60)\\), the surplus at a price of \\(\\$80\\), and the new equilibrium \\(E_2^*(25, \\$70)\\) following a rightward demand shift.\n\n\n\nFigure 3. Market Equilibrium and Demand Shift. At \\(\\$80\\), the original curves imply \\(Q_d=10\\) and \\(Q_s=30\\), a surplus of \\(20\\) units. A rightward shift in demand creates a shortage at the original equilibrium price of \\(\\$60\\); the market moves to \\(E_2^*(25,\\$70)\\).\n\n\n\n\nReal-World Application: Simultaneous Shifts and Coffee Prices\nAs a hypothetical, suppose greater demand for AI servers shifts semiconductor demand right while new fabrication capacity shifts supply right. Both shifts raise equilibrium quantity; their effects on equilibrium price oppose one another, so the net price change depends on the relative sizes of the shifts.\nFRED’s series APU0000717311 reports an average U.S. city price for a pound of 100% ground-roast coffee; its July 2026 observation is \\(\\$9.317\\) per pound, not seasonally adjusted. This is a single-product market price observation—not a measure of quantity, not a way to identify a demand or supply shift by itself, and not an economy-wide inflation index. FRED cautions that average-price series are best for the price in a particular month; economists use aggregate price indexes (such as the CPI, PPI, or GDP Deflator, covered in Macroeconomics) to study economy-wide price changes over time.\n\n\nMathematical Foundation (Algebra Level)\nMarket equilibrium solves the system of two linear equations simultaneously (assuming linear demand and supply with nonnegative quantities):\n\\[\nQ_d(P^*) = Q_s(P^*) \\quad \\text{or} \\quad P_d(Q^*) = P_s(Q^*)\n\\]\n\n\n\n\n\n\nNoteWork It Out: Market Equilibrium, Disequilibrium, and Comparative Statics\n\n\n\nIn a city’s market for portable solar generators, demand is \\(Q_d = 500 - 2P\\) and supply is \\(Q_s = -100 + 4P\\) (for \\(P \\ge \\$25\\)).\n\nSolve for the initial market equilibrium price \\(P_1^*\\) and quantity \\(Q_1^*\\).\nDetermine whether a price of \\(P = \\$120\\) creates a surplus or a shortage, and compute its exact size.\nSuppose lower solar-cell costs shift supply rightward by \\(60\\) generators at every price, giving \\(Q_s^{\\text{new}} = -40 + 4P\\) (for \\(P \\ge \\$10\\)). Find the new equilibrium \\((Q_2^*, P_2^*)\\) and verify the comparative statics prediction.\n\nStep-by-Step Breakdown:\n\nSet \\(Q_d = Q_s\\) and Solve for \\(P_1^*\\):\n\n\\[\n500 - 2P_1^* = -100 + 4P_1^* \\implies 600 = 6P_1^* \\implies P_1^* = \\mathbf{\\$100}\n\\]\nSubstitute \\(P_1^* = \\$100\\) into either equation to find \\(Q_1^*\\):\n\\[\nQ_1^* = 500 - 2(100) = \\mathbf{300\\text{ generators}} \\qquad (\\text{check: } -100 + 4(100) = 300)\n\\]\n\nEvaluate Disequilibrium at \\(P = \\$120\\):\n\n\\[\nQ_d(120) = 500 - 2(120) = 260\\text{ units}, \\qquad Q_s(120) = -100 + 4(120) = 380\\text{ units}\n\\]\nBecause \\(Q_s\\ (380) &gt; Q_d\\ (260)\\), there is a surplus of \\(380 - 260 = \\mathbf{120\\text{ generators}}\\).\n\nSolve the Shifted Equilibrium (\\(Q_d = Q_s^{\\text{new}}\\)):\n\n\\[\n500 - 2P_2^* = -40 + 4P_2^* \\implies 540 = 6P_2^* \\implies P_2^* = \\mathbf{\\$90}\n\\]\nSubstitute \\(P_2^* = \\$90\\) into either equation:\n\\[\nQ_2^* = 500 - 2(90) = \\mathbf{320\\text{ generators}} \\qquad (\\text{check: } -40 + 4(90) = 320)\n\\]\nConclusion: The initial market clears at \\(P_1^* = \\$100\\) and \\(Q_1^* = 300\\); pricing above equilibrium at \\(\\$120\\) leaves \\(120\\) unsold units on shelves. When lower input costs shift supply rightward by \\(60\\) units, equilibrium price falls from \\(\\$100\\) to \\(\\$90\\) and equilibrium quantity rises from \\(300\\) to \\(320\\)—matching Table~\\(\\ref{tab:comparative_statics}\\).\n\n\n\n\n\n\n\n\nNoteOptional Advanced Section: Comparative Statics via Total Differentiation\n\n\n\nNote for Economics Majors and Quantitative Students: Let general demand be \\(Q_d(P, \\alpha)\\) with \\(\\frac{\\partial Q_d}{\\partial P} &lt; 0\\) and shift parameter \\(\\alpha\\) (\\(\\frac{\\partial Q_d}{\\partial \\alpha} &gt; 0\\)), and let upward-sloping supply be \\(Q_s(P)\\) with \\(\\frac{dQ_s}{dP} &gt; 0\\). Differentiating the equilibrium identity \\(Q_d(P^*, \\alpha) - Q_s(P^*) = 0\\) with respect to \\(\\alpha\\):\n\\[\n\\frac{\\partial Q_d}{\\partial P} \\frac{dP^*}{d\\alpha} + \\frac{\\partial Q_d}{\\partial \\alpha} - \\frac{dQ_s}{dP}\\frac{dP^*}{d\\alpha} = 0 \\implies \\frac{dP^*}{d\\alpha} = \\frac{\\partial Q_d / \\partial \\alpha}{\\frac{dQ_s}{dP} - \\frac{\\partial Q_d}{\\partial P}} &gt; 0\n\\]\nBecause \\(\\frac{dQ_s}{dP} &gt; 0\\) and \\(\\frac{\\partial Q_d}{\\partial P} &lt; 0\\), the denominator is strictly positive, confirming analytically that any positive demand shock (\\(\\partial Q_d / \\partial \\alpha &gt; 0\\)) strictly raises equilibrium price \\(P^*\\) and equilibrium quantity (\\(\\frac{dQ^*}{d\\alpha} = \\frac{dQ_s}{dP}\\frac{dP^*}{d\\alpha} &gt; 0\\)).\n\n\n\n\n\n\n\n\nTipBring It Home: Diagnosing the Campus Coffee Market\n\n\n\nReturn to the campus coffee shop from the start of the chapter. If the shop raised its menu price and sold fewer lattes while no outside market factor changed, students simply moved upward along the existing demand curve (a lower quantity demanded). If a rival café opened nearby, student demand for the original shop shifted leftward, pushing both equilibrium price and quantity down. If coffee-bean costs jumped, supply shifted leftward, pushing price up and quantity down. And if student demand rose during finals week at the same time bean costs rose, Table~\\(\\ref{tab:comparative_statics}\\) shows that equilibrium price must rise while the net change in quantity depends on which shift is larger. In every case, \\(P\\) refers specifically to the single-market price of campus coffee—distinct from economy-wide inflation indexes.",
-    "crumbs": [
-      "Foundations of Market Analysis",
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Chapter 3: Supply, Demand, and Market Equilibrium</span>"
-    ]
-  },
-  {
-    "objectID": "ch03_supply_demand.html#bring-it-home-diagnose-the-coffee-market",
-    "href": "ch03_supply_demand.html#bring-it-home-diagnose-the-coffee-market",
-    "title": "3  Chapter 3: Supply, Demand, and Market Equilibrium",
-    "section": "Bring It Home: Diagnose the Coffee Market",
-    "text": "Bring It Home: Diagnose the Coffee Market\nReturn to the campus coffee shop. A price reduction changes quantity demanded along a given demand curve; a change in student preferences shifts demand; and a rise in bean costs shifts supply. Identifying which curve changed is the first step toward explaining the new equilibrium.",
     "crumbs": [
       "Foundations of Market Analysis",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Chapter 3: Supply, Demand, and Market Equilibrium</span>"
@@ -296,435 +307,6 @@
     ]
   },
   {
-    "objectID": "ch06_costs_production.html#cost-duality-and-minimum-crossings",
-    "href": "ch06_costs_production.html#cost-duality-and-minimum-crossings",
-    "title": "6  Chapter 6: The Theory of the Firm: Production and Cost Curves",
-    "section": "6.2 Cost Duality and Minimum Crossings",
-    "text": "6.2 Cost Duality and Minimum Crossings\nTotal Cost \\(TC = FC + VC(Q)\\). Marginal Cost is inversely linked to productivity: \\(MC = \\frac{w}{MP_L}\\). Average Total Cost \\(ATC = AFC + AVC\\). \\(MC\\) intersects \\(ATC\\) and \\(AVC\\) at their minimum points:\n\\[\n\\frac{d(ATC)}{dQ} = \\frac{MC - ATC}{Q} = 0 \\implies MC = ATC\n\\]",
-    "crumbs": [
-      "Firm Behavior & Market Structures",
-      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Chapter 6: The Theory of the Firm: Production and Cost Curves</span>"
-    ]
-  },
-  {
-    "objectID": "ch07_perfect_competition.html",
-    "href": "ch07_perfect_competition.html",
-    "title": "7  Chapter 7: Perfect Competition and Long-Run Industry Equilibrium",
-    "section": "",
-    "text": "7.1 Price-Taking Behavior and Short-Run Profit Maximization",
-    "crumbs": [
-      "Firm Behavior & Market Structures",
-      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Chapter 7: Perfect Competition and Long-Run Industry Equilibrium</span>"
-    ]
-  },
-  {
-    "objectID": "ch07_perfect_competition.html#shutdown-and-exit-rules",
-    "href": "ch07_perfect_competition.html#shutdown-and-exit-rules",
-    "title": "7  Chapter 7: Perfect Competition and Long-Run Industry Equilibrium",
-    "section": "7.2 Shutdown and Exit Rules",
-    "text": "7.2 Shutdown and Exit Rules\n\nShort-Run Shutdown: Produce if \\(P \\ge \\min AVC\\); halt if \\(P &lt; \\min AVC\\).\nLong-Run Exit: Remain in market if \\(P \\ge \\min ATC\\); exit if \\(P &lt; \\min ATC\\).\n\nIn long-run equilibrium, free entry and exit enforce zero economic profit: \\(P = MR = MC = \\min ATC\\).",
-    "crumbs": [
-      "Firm Behavior & Market Structures",
-      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Chapter 7: Perfect Competition and Long-Run Industry Equilibrium</span>"
-    ]
-  },
-  {
-    "objectID": "ch08_monopoly.html",
-    "href": "ch08_monopoly.html",
-    "title": "8  Chapter 8: Monopoly, Market Power, and Price Discrimination",
-    "section": "",
-    "text": "8.1 Barriers to Entry and Monopoly Revenue Mechanics",
-    "crumbs": [
-      "Firm Behavior & Market Structures",
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Chapter 8: Monopoly, Market Power, and Price Discrimination</span>"
-    ]
-  },
-  {
-    "objectID": "ch08_monopoly.html#a-scanner-a-local-market-and-the-cost-of-entry",
-    "href": "ch08_monopoly.html#a-scanner-a-local-market-and-the-cost-of-entry",
-    "title": "8  Chapter 8: Monopoly, Market Power, and Price Discrimination",
-    "section": "8.2 A Scanner, a Local Market, and the Cost of Entry",
-    "text": "8.2 A Scanner, a Local Market, and the Cost of Entry\nConsider a hospital deciding whether to operate an advanced diagnostic scanner. The equipment has a large fixed cost: it must be purchased, staffed, maintained, and kept available even when no patient is being scanned. Once installed, the marginal cost of one additional scan may be much smaller than the average cost at low volume. A nearby clinic considering entry must also recruit technicians, obtain regulatory approvals, and attract enough patients to cover its fixed costs.\nThis example helps distinguish scale economies from monopoly power. A scanner can lower average cost as its fixed cost is spread over more scans, but that fact alone does not establish that the hospital is a monopolist. We must define the relevant service and geographic market, identify reasonable substitutes, and examine whether entry is feasible. A patient may travel to another hospital, use a different diagnostic test, or defer a scan; each possibility changes the competitive constraint.\n\n\n\n\n\n\nTipIllustrative Hospital Scanner Calculation\n\n\n\nSuppose annualized fixed cost is $900,000 and the marginal cost of each scan is $100. At 3,000 scans per year, average total cost is \\(900{,}000/3{,}000 + 100 = \\$400\\) per scan. At 9,000 scans, it is \\(900{,}000/9{,}000 + 100 = \\$200\\). These values are illustrative, not hospital data. Higher volume lowers average cost over this range, but it does not by itself prove that the hospital can profitably raise price above the level constrained by alternatives.",
-    "crumbs": [
-      "Firm Behavior & Market Structures",
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Chapter 8: Monopoly, Market Power, and Price Discrimination</span>"
-    ]
-  },
-  {
-    "objectID": "ch08_monopoly.html#the-demand-curve-marginal-revenue-and-the-graph",
-    "href": "ch08_monopoly.html#the-demand-curve-marginal-revenue-and-the-graph",
-    "title": "8  Chapter 8: Monopoly, Market Power, and Price Discrimination",
-    "section": "8.3 The Demand Curve, Marginal Revenue, and the Graph",
-    "text": "8.3 The Demand Curve, Marginal Revenue, and the Graph\nA competitive firm can sell another unit at the going market price without changing the price received on earlier units. A single-price monopolist cannot: to sell an additional unit, it generally must lower the price, and that lower price applies to all units sold. Therefore its marginal revenue lies below its demand curve.\nIn the standard graph, put quantity on the horizontal axis and price or cost per unit on the vertical axis. Draw a downward-sloping demand curve \\(D\\) and a marginal-revenue curve \\(MR\\) below it. Draw marginal cost \\(MC\\) rising or horizontal. The monopolist chooses the quantity at the intersection of \\(MR\\) and \\(MC\\), then moves vertically to the demand curve to find the price consumers will pay. Do not read the monopoly price from the \\(MR=MC\\) intersection: that intersection determines quantity, not price.\nThe competitive benchmark is the quantity where willingness to pay on demand equals marginal cost. With downward-sloping demand and the same marginal cost, the monopoly quantity is lower and its price is higher than that benchmark. The missing mutually beneficial trades between the two quantities are the source of deadweight loss.",
-    "crumbs": [
-      "Firm Behavior & Market Structures",
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Chapter 8: Monopoly, Market Power, and Price Discrimination</span>"
-    ]
-  },
-  {
-    "objectID": "ch08_monopoly.html#a-linear-model-from-story-to-equation",
-    "href": "ch08_monopoly.html#a-linear-model-from-story-to-equation",
-    "title": "8  Chapter 8: Monopoly, Market Power, and Price Discrimination",
-    "section": "8.4 A Linear Model: From Story to Equation",
-    "text": "8.4 A Linear Model: From Story to Equation\nLet inverse demand be \\(P(Q)=100-2Q\\) and constant marginal cost be \\(MC=20\\), with no fixed cost in this numerical exercise. Total revenue is \\(TR(Q)=P(Q)Q=100Q-2Q^2\\). Differentiating gives \\(MR(Q)=100-4Q\\). The firm’s profit-maximizing condition is \\(MR=MC\\):\n\\[\n100-4Q_M=20 \\quad\\Longrightarrow\\quad Q_M=20, \\qquad P_M=100-2(20)=60.\n\\]\nAt this outcome, profit is \\((P_M-MC)Q_M=(60-20)20=800\\). The competitive quantity in this simplified model solves \\(P=MC\\), so \\(100-2Q_C=20\\), or \\(Q_C=40\\). Deadweight loss is the triangle between demand and marginal cost over the units from 20 to 40:\n\\[\nDWL=\\tfrac{1}{2}(Q_C-Q_M)(P_M-MC)=\\tfrac{1}{2}(20)(40)=400.\n\\]\nThe triangle formula assumes the linear curves used here. If curves are nonlinear, deadweight loss is the area between marginal social benefit and marginal cost over the underproduced units.\nThe Lerner index relates a firm’s price-cost margin to the absolute value of demand elasticity at the optimum, under the assumptions of a single-price profit-maximizing firm with an interior solution:\n\\[\nL=\\frac{P-MC}{P}=\\frac{1}{|\\varepsilon_d|}.\n\\]\nIn the example, \\(L=(60-20)/60=2/3\\). A larger index signals a larger price-cost margin relative to price; it is not, by itself, a complete measure of consumer harm or a legal finding of anticompetitive conduct.\n\n\n\n\n\n\nNoteClear It Up: One Seller Does Not Automatically Mean Monopoly Power\n\n\n\nThe number of firms in a narrow category is not enough to establish market power. The relevant market includes products and locations that buyers see as substitutes, and potential entry can constrain an incumbent even before a new firm opens. Conversely, several firms may still have substantial market power if they face weak competition.",
-    "crumbs": [
-      "Firm Behavior & Market Structures",
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Chapter 8: Monopoly, Market Power, and Price Discrimination</span>"
-    ]
-  },
-  {
-    "objectID": "ch08_monopoly.html#price-discrimination",
-    "href": "ch08_monopoly.html#price-discrimination",
-    "title": "8  Chapter 8: Monopoly, Market Power, and Price Discrimination",
-    "section": "8.5 Price Discrimination",
-    "text": "8.5 Price Discrimination\nPrice discrimination means charging different prices for the same or similar product when the difference is not explained by a difference in marginal cost. It requires some ability to set price, a way to sort or identify buyers, and limits on resale between buyer groups. Student discounts, time-based fares, and quantity discounts are familiar examples, although their economic and legal details differ.\nUnder first-degree discrimination, a seller charges each buyer close to that buyer’s willingness to pay. In the idealized model, output can expand toward the efficient quantity while the seller captures most consumer surplus. Under third-degree discrimination, the seller separates observable groups and sets different prices; the group with less elastic demand generally faces the higher markup, provided marginal costs are comparable. Price discrimination can expand access for some buyers, but it can also transfer surplus from consumers to the seller. Its welfare effect depends on output, costs, and who receives the service.",
-    "crumbs": [
-      "Firm Behavior & Market Structures",
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Chapter 8: Monopoly, Market Power, and Price Discrimination</span>"
-    ]
-  },
-  {
-    "objectID": "ch08_monopoly.html#a-fred-price-index-is-not-a-monopoly-test",
-    "href": "ch08_monopoly.html#a-fred-price-index-is-not-a-monopoly-test",
-    "title": "8  Chapter 8: Monopoly, Market Power, and Price Discrimination",
-    "section": "8.6 A FRED Price Index Is Not a Monopoly Test",
-    "text": "8.6 A FRED Price Index Is Not a Monopoly Test\nFRED series CPIMEDSL is the Consumer Price Index for All Urban Consumers: Medical Care in U.S. City Average. It is a monthly, seasonally adjusted index with base period 1982-1984=100. The September 2026 observation is 593.666. The index tracks the average price movement of a defined basket; it is not a price for a particular hospital scanner, a hospital’s marginal cost, or a measure of concentration. A rising index alone therefore cannot show that monopoly power caused medical-care inflation. To test that claim, researchers would also need evidence about product markets, entry, costs, quality, and substitutes.",
-    "crumbs": [
-      "Firm Behavior & Market Structures",
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Chapter 8: Monopoly, Market Power, and Price Discrimination</span>"
-    ]
-  },
-  {
-    "objectID": "ch08_monopoly.html#check-your-understanding",
-    "href": "ch08_monopoly.html#check-your-understanding",
-    "title": "8  Chapter 8: Monopoly, Market Power, and Price Discrimination",
-    "section": "8.7 Check Your Understanding",
-    "text": "8.7 Check Your Understanding\n\nIn the linear example, what price corresponds to the quantity where \\(MR=MC\\)? Why is the intersection itself not the monopoly price?\nIf the demand curve becomes more elastic at the optimum while marginal cost is unchanged, what does the Lerner relation predict about the percentage markup?\nA hospital is the only provider of one scanner type in a town. Name two additional facts needed before concluding that it has market power in the relevant market.\n\nAnswers: (1) \\(P=60\\), read from demand at \\(Q=20\\); the \\(MR=MC\\) intersection identifies quantity. (2) The markup share \\(L\\) falls. (3) Examples include travel distance to substitutes, alternative diagnostic procedures, and the likelihood of entry.",
-    "crumbs": [
-      "Firm Behavior & Market Structures",
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Chapter 8: Monopoly, Market Power, and Price Discrimination</span>"
-    ]
-  },
-  {
-    "objectID": "ch09_imperfect_competition_game_theory.html",
-    "href": "ch09_imperfect_competition_game_theory.html",
-    "title": "9  Chapter 9: Monopolistic Competition, Oligopoly, and Game Theory",
-    "section": "",
-    "text": "9.1 Monopolistic Competition and Excess Capacity",
-    "crumbs": [
-      "Firm Behavior & Market Structures",
-      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Chapter 9: Monopolistic Competition, Oligopoly, and Game Theory</span>"
-    ]
-  },
-  {
-    "objectID": "ch09_imperfect_competition_game_theory.html#oligopoly-game-theory",
-    "href": "ch09_imperfect_competition_game_theory.html#oligopoly-game-theory",
-    "title": "9  Chapter 9: Monopolistic Competition, Oligopoly, and Game Theory",
-    "section": "9.2 Oligopoly Game Theory",
-    "text": "9.2 Oligopoly Game Theory\nFirms exhibit strategic interdependence. In a \\(2 \\times 2\\) Prisoner’s Dilemma, dominant strategies lead to a non-cooperative Nash equilibrium where both firms discount, undercutting cartel profit.",
-    "crumbs": [
-      "Firm Behavior & Market Structures",
-      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Chapter 9: Monopolistic Competition, Oligopoly, and Game Theory</span>"
-    ]
-  },
-  {
-    "objectID": "ch10_externalities_public_goods.html",
-    "href": "ch10_externalities_public_goods.html",
-    "title": "10  Chapter 10: Externalities, Public Goods, and Common Resources",
-    "section": "",
-    "text": "10.1 Negative and Positive Externalities",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Chapter 10: Externalities, Public Goods, and Common Resources</span>"
-    ]
-  },
-  {
-    "objectID": "ch10_externalities_public_goods.html#a-neighborhood-a-plant-and-unpriced-costs",
-    "href": "ch10_externalities_public_goods.html#a-neighborhood-a-plant-and-unpriced-costs",
-    "title": "10  Chapter 10: Externalities, Public Goods, and Common Resources",
-    "section": "10.2 A Neighborhood, a Plant, and Unpriced Costs",
-    "text": "10.2 A Neighborhood, a Plant, and Unpriced Costs\nImagine a production facility that releases pollution affecting nearby residents. The firm pays for labor, energy, and materials, but without a fee or regulation it may not pay for all health and environmental damage imposed on others. The firm’s private production decision can therefore differ from the decision that maximizes total surplus. The same logic applies to traffic congestion: one driver’s trip adds delay to other road users, a cost the driver may not fully consider.\nAn externality is a cost or benefit from an action that affects a third party outside the transaction. A negative externality creates a wedge between private and social cost; a positive externality creates a wedge between private and social benefit. Not every spillover is a market failure of equal size: measurement, the number of affected parties, property rights, and transaction costs matter.",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Chapter 10: Externalities, Public Goods, and Common Resources</span>"
-    ]
-  },
-  {
-    "objectID": "ch10_externalities_public_goods.html#negative-production-externalities-the-graph",
-    "href": "ch10_externalities_public_goods.html#negative-production-externalities-the-graph",
-    "title": "10  Chapter 10: Externalities, Public Goods, and Common Resources",
-    "section": "10.3 Negative Production Externalities: The Graph",
-    "text": "10.3 Negative Production Externalities: The Graph\nFor a negative production externality, place quantity on the horizontal axis and dollars per unit on the vertical axis. Draw marginal private cost (\\(MPC\\)) below marginal social cost (\\(MSC\\)), because \\(MSC\\) includes the damage borne by third parties. Draw marginal benefit (\\(MB\\)), assumed here to equal marginal private benefit. The unregulated market produces where \\(MB=MPC\\). The efficient quantity is where \\(MB=MSC\\); it is lower in this example. The vertical distance between \\(MSC\\) and \\(MPC\\) is marginal external cost (\\(MEC\\)). The overproduced units create deadweight loss between the benefit and social-cost curves.",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Chapter 10: Externalities, Public Goods, and Common Resources</span>"
-    ]
-  },
-  {
-    "objectID": "ch10_externalities_public_goods.html#a-corrective-tax-calculation",
-    "href": "ch10_externalities_public_goods.html#a-corrective-tax-calculation",
-    "title": "10  Chapter 10: Externalities, Public Goods, and Common Resources",
-    "section": "10.4 A Corrective-Tax Calculation",
-    "text": "10.4 A Corrective-Tax Calculation\nSuppose inverse marginal benefit is \\(MB=100-Q\\), marginal private cost is \\(MPC=20+Q\\), and marginal external cost is a constant 10 dollars per unit. Then \\(MSC=MPC+MEC=30+Q\\). The unregulated outcome satisfies \\(100-Q=20+Q\\), giving \\(Q_M=40\\). The efficient outcome satisfies \\(100-Q=30+Q\\), giving \\(Q^*=35\\). A per-unit tax equal to \\(MEC(Q^*)=10\\) makes the private decision face the social marginal cost at the efficient quantity: \\[\\begin{equation}\nMB(Q^*)=MSC(Q^*)=MPC(Q^*)+t^*, \\qquad t^*=MEC(Q^*)=10.\n\\end{equation}\\] In this linear example, the deadweight loss from the five excess units is \\(\\tfrac{1}{2}(40-35)(10)=25\\) dollars per period. The triangle formula depends on the linear, constant-damage assumptions; with changing damage, use the area between \\(MB\\) and \\(MSC\\).\n\n\n\n\n\n\nTipFRED Data: Emissions Are Not a Damage Estimate\n\n\n\nFRED series EMISSCO2TOTVTTTOUSA reports U.S. total carbon dioxide emissions from all sectors and fuels, in million metric tons, annually and not seasonally adjusted. It records 4,594.7 million metric tons in 2020 and 4,911.2 in 2021. These totals describe emissions, not the marginal health or climate damage from one additional unit, and the year-to-year rebound does not identify a single cause. Students should separate measured quantities from an external-cost estimate.",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Chapter 10: Externalities, Public Goods, and Common Resources</span>"
-    ]
-  },
-  {
-    "objectID": "ch10_externalities_public_goods.html#positive-externalities-and-corrective-subsidies",
-    "href": "ch10_externalities_public_goods.html#positive-externalities-and-corrective-subsidies",
-    "title": "10  Chapter 10: Externalities, Public Goods, and Common Resources",
-    "section": "10.5 Positive Externalities and Corrective Subsidies",
-    "text": "10.5 Positive Externalities and Corrective Subsidies\nVaccination can reduce a recipient’s risk and lower transmission risk for others. If decision-makers consider only private benefit, participation may be below the socially efficient level. In a graph, marginal social benefit (\\(MSB\\)) lies above marginal private benefit (\\(MPB\\)). The market chooses where \\(MPB=MC\\); the efficient quantity satisfies \\(MSB=MC\\). A subsidy can encourage participation, but its design should account for fiscal cost, targeting, and the size of the spillover rather than assuming every private benefit deserves public payment.",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Chapter 10: Externalities, Public Goods, and Common Resources</span>"
-    ]
-  },
-  {
-    "objectID": "ch10_externalities_public_goods.html#public-goods-and-common-resources",
-    "href": "ch10_externalities_public_goods.html#public-goods-and-common-resources",
-    "title": "10  Chapter 10: Externalities, Public Goods, and Common Resources",
-    "section": "10.6 Public Goods and Common Resources",
-    "text": "10.6 Public Goods and Common Resources\nGoods can be classified by whether people can be excluded and whether one person’s use reduces another’s use. Private goods are excludable and rival; public goods are difficult to exclude people from and are non-rival over the relevant range. A lighthouse signal is a classic stylized example. Common resources are difficult to exclude users from but rival, such as a congested fishery. Club goods are excludable and largely non-rival until congestion, such as a subscription service.\nThe free-rider problem occurs when people can benefit without paying, making voluntary private provision difficult. For a pure public good, efficiency requires the sum of individuals’ marginal willingness to pay to equal marginal cost: \\[\\begin{equation}\n\\sum_i MB_i(Q^*)=MC(Q^*).\n\\end{equation}\\] For a common resource, each user may ignore the congestion or depletion imposed on others. Property rights, access rules, tradable permits, or community management can help, but monitoring and enforcement have costs.\n\n\n\n\n\n\nNoteClear It Up: A Tax Does Not Erase the Externality\n\n\n\nA corrective tax changes private incentives; it does not make the physical damage disappear. The efficient tax is tied to marginal external damage at the efficient quantity under the model’s assumptions. Distribution, measurement error, and administrative costs still matter.",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Chapter 10: Externalities, Public Goods, and Common Resources</span>"
-    ]
-  },
-  {
-    "objectID": "ch10_externalities_public_goods.html#check-your-understanding",
-    "href": "ch10_externalities_public_goods.html#check-your-understanding",
-    "title": "10  Chapter 10: Externalities, Public Goods, and Common Resources",
-    "section": "10.7 Check Your Understanding",
-    "text": "10.7 Check Your Understanding\n\nIn the numerical example, why is the market quantity larger than the efficient quantity?\nIf marginal external damage rises with output, should the efficient tax necessarily equal the damage at the unregulated market quantity?\nGive one example of a common resource and explain which of the two defining properties it has.\n\nAnswers: (1) Producers face \\(MPC\\) rather than the higher \\(MSC\\). (2) No; the Pigouvian tax is the marginal damage at the efficient quantity in the standard model. (3) A fishery is rival and difficult to exclude users from without enforceable access rules.",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Chapter 10: Externalities, Public Goods, and Common Resources</span>"
-    ]
-  },
-  {
-    "objectID": "ch11_consumer_choice.html",
-    "href": "ch11_consumer_choice.html",
-    "title": "11  Chapter 11: Consumer Choice Theory: Utility and Indifference Curves",
-    "section": "",
-    "text": "11.1 The Budget Constraint and Relative Prices",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Chapter 11: Consumer Choice Theory: Utility and Indifference Curves</span>"
-    ]
-  },
-  {
-    "objectID": "ch11_consumer_choice.html#a-monthly-budget-and-two-goods",
-    "href": "ch11_consumer_choice.html#a-monthly-budget-and-two-goods",
-    "title": "11  Chapter 11: Consumer Choice Theory: Utility and Indifference Curves",
-    "section": "11.2 A Monthly Budget and Two Goods",
-    "text": "11.2 A Monthly Budget and Two Goods\nSuppose a student allocates a fixed monthly budget between meals (\\(X\\)) and transit trips (\\(Y\\)). The budget is limited, so buying more of one good means giving up some of the other. The consumer’s choice depends on prices, income, and preferences; the model does not claim that every person calculates derivatives before buying lunch. It organizes the trade-offs implied by those constraints.",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Chapter 11: Consumer Choice Theory: Utility and Indifference Curves</span>"
-    ]
-  },
-  {
-    "objectID": "ch11_consumer_choice.html#the-budget-line-geometric-description",
-    "href": "ch11_consumer_choice.html#the-budget-line-geometric-description",
-    "title": "11  Chapter 11: Consumer Choice Theory: Utility and Indifference Curves",
-    "section": "11.3 The Budget Line: Geometric Description",
-    "text": "11.3 The Budget Line: Geometric Description\nPlace meals \\(X\\) on the horizontal axis and transit trips \\(Y\\) on the vertical axis. The budget line slopes downward. Its horizontal intercept is the number of meals affordable if all income is spent on meals; its vertical intercept is the number of transit trips affordable if all income is spent on transit. A rise in income shifts the budget line outward in parallel when prices are fixed. A change in one price pivots the line around the intercept for the other good.\nThe budget constraint is \\[\\begin{equation}\nP_xX+P_yY=I, \\qquad Y=\\frac{I}{P_y}-\\frac{P_x}{P_y}X.\n\\end{equation}\\] The slope is \\(-P_x/P_y\\): it is the number of transit trips that must be forgone to purchase one more meal while staying on the same budget line.",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Chapter 11: Consumer Choice Theory: Utility and Indifference Curves</span>"
-    ]
-  },
-  {
-    "objectID": "ch11_consumer_choice.html#preferences-utility-and-indifference-curves",
-    "href": "ch11_consumer_choice.html#preferences-utility-and-indifference-curves",
-    "title": "11  Chapter 11: Consumer Choice Theory: Utility and Indifference Curves",
-    "section": "11.4 Preferences, Utility, and Indifference Curves",
-    "text": "11.4 Preferences, Utility, and Indifference Curves\nAn indifference curve collects bundles that provide the same ordinal utility. A higher curve represents a preferred bundle when preferences are monotonic. With well-behaved preferences, indifference curves slope downward and are convex to the origin: as a person has more of \\(X\\) relative to \\(Y\\), they are generally willing to give up fewer units of \\(Y\\) for another unit of \\(X\\).\nMarginal utility (\\(MU_x\\)) is the change in utility from a small increase in \\(X\\), holding \\(Y\\) fixed. The marginal rate of substitution is the absolute slope of an indifference curve: \\[\\begin{equation}\nMRS_{XY}=\\frac{MU_x}{MU_y}.\n\\end{equation}\\] Utility numbers are a representation for ranking choices, not a literal measurement of happiness that can be compared across people.",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Chapter 11: Consumer Choice Theory: Utility and Indifference Curves</span>"
-    ]
-  },
-  {
-    "objectID": "ch11_consumer_choice.html#choice-at-a-tangency-worked-example",
-    "href": "ch11_consumer_choice.html#choice-at-a-tangency-worked-example",
-    "title": "11  Chapter 11: Consumer Choice Theory: Utility and Indifference Curves",
-    "section": "11.5 Choice at a Tangency: Worked Example",
-    "text": "11.5 Choice at a Tangency: Worked Example\nLet income be \\(I=60\\), with \\(P_x=4\\) and \\(P_y=3\\). The consumer has Cobb-Douglas utility \\(U(X,Y)=XY\\). Since \\(MU_x=Y\\) and \\(MU_y=X\\), the tangency condition \\(MRS=P_x/P_y\\) implies \\(Y/X=4/3\\). Combining this with the budget constraint gives \\(X^*=7.5\\) meals and \\(Y^*=10\\) transit trips. The bundle exhausts the budget: \\(4(7.5)+3(10)=60\\).\nFor an interior optimum with smooth, convex preferences: \\[\\begin{equation}\n\\frac{MU_x}{MU_y}=\\frac{P_x}{P_y} \\quad\\Longleftrightarrow\\quad \\frac{MU_x}{P_x}=\\frac{MU_y}{P_y}.\n\\end{equation}\\] At a corner solution, the consumer chooses only one good; the tangency equality need not hold. Perfect substitutes, perfect complements, and nonstandard preferences can also change the shape of the solution.",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Chapter 11: Consumer Choice Theory: Utility and Indifference Curves</span>"
-    ]
-  },
-  {
-    "objectID": "ch11_consumer_choice.html#price-changes-substitution-and-income-effects",
-    "href": "ch11_consumer_choice.html#price-changes-substitution-and-income-effects",
-    "title": "11  Chapter 11: Consumer Choice Theory: Utility and Indifference Curves",
-    "section": "11.6 Price Changes: Substitution and Income Effects",
-    "text": "11.6 Price Changes: Substitution and Income Effects\nIf the price of \\(X\\) falls, the budget line pivots outward along the \\(X\\) axis. The total change in the chosen amount of \\(X\\) can be separated conceptually into a substitution effect and an income effect. The substitution effect reflects the change in relative prices while holding purchasing power conceptually constant; the income effect reflects the change in real purchasing power. For a normal good, both effects of a price decrease usually raise quantity demanded. For an inferior good, the income effect works in the opposite direction and may partly offset the substitution effect. A parallel budget shift is caused by a change in income at fixed prices; it is not the price-change income effect itself.\n\n\n\n\n\n\nNoteClear It Up: The Price Change Pivots the Budget Line\n\n\n\nA change in \\(P_x\\) changes the budget line’s slope and rotates it around the \\(Y\\) intercept. A change in income shifts the entire budget line in parallel when both prices remain fixed. Keep these two geometric changes distinct.",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Chapter 11: Consumer Choice Theory: Utility and Indifference Curves</span>"
-    ]
-  },
-  {
-    "objectID": "ch11_consumer_choice.html#fred-data-and-real-purchasing-power",
-    "href": "ch11_consumer_choice.html#fred-data-and-real-purchasing-power",
-    "title": "11  Chapter 11: Consumer Choice Theory: Utility and Indifference Curves",
-    "section": "11.7 FRED Data and Real Purchasing Power",
-    "text": "11.7 FRED Data and Real Purchasing Power\nFRED series CPIAUCSL is the Consumer Price Index for All Urban Consumers: All Items in U.S. City Average. It is monthly, seasonally adjusted, and indexed to 1982-1984=100; its September 2026 observation is 336.298. The CPI is a broad price index, not the exact cost of every household’s basket. It can help convert a nominal dollar amount to a broad real-dollar comparison, but it does not identify an individual’s preferences or their personal inflation rate.",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Chapter 11: Consumer Choice Theory: Utility and Indifference Curves</span>"
-    ]
-  },
-  {
-    "objectID": "ch11_consumer_choice.html#check-your-understanding",
-    "href": "ch11_consumer_choice.html#check-your-understanding",
-    "title": "11  Chapter 11: Consumer Choice Theory: Utility and Indifference Curves",
-    "section": "11.8 Check Your Understanding",
-    "text": "11.8 Check Your Understanding\n\nWith \\(I=60\\), \\(P_x=4\\), and \\(P_y=3\\), what are the two intercepts of the budget line?\nWhy does the budget line pivot rather than shift in parallel when only \\(P_x\\) changes?\nIs utility measured in directly comparable units across people? Explain.\n\nAnswers: (1) \\(X=15\\) and \\(Y=20\\). (2) The \\(X\\) intercept changes while the \\(Y\\) intercept remains \\(I/P_y\\). (3) No; ordinal utility represents an individual’s ranking of bundles.",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Chapter 11: Consumer Choice Theory: Utility and Indifference Curves</span>"
-    ]
-  },
-  {
-    "objectID": "ch12_factor_markets.html",
-    "href": "ch12_factor_markets.html",
-    "title": "12  Chapter 12: Factor Markets, Labor Demand, and Wage Determination",
-    "section": "",
-    "text": "12.1 Derived Demand and Marginal Revenue Product of Labor",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Chapter 12: Factor Markets, Labor Demand, and Wage Determination</span>"
-    ]
-  },
-  {
-    "objectID": "ch12_factor_markets.html#monopsony-power",
-    "href": "ch12_factor_markets.html#monopsony-power",
-    "title": "12  Chapter 12: Factor Markets, Labor Demand, and Wage Determination",
-    "section": "12.2 Monopsony Power",
-    "text": "12.2 Monopsony Power\nA monopsonist faces an upward-sloping labor supply, so Marginal Factor Cost exceeds wage (\\(MFC_L &gt; W\\)). Firms hire where \\(MRP_L = MFC_L\\) and pay \\(W &lt; MRP_L\\). Binding minimum wages can raise both wage and employment under monopsony.",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Chapter 12: Factor Markets, Labor Demand, and Wage Determination</span>"
-    ]
-  },
-  {
-    "objectID": "ch13_asymmetric_information_risk.html",
-    "href": "ch13_asymmetric_information_risk.html",
-    "title": "13  Chapter 13: Asymmetric Information, Risk, and Market Design",
-    "section": "",
-    "text": "13.1 Adverse Selection, Signaling, and Screening",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Chapter 13: Asymmetric Information, Risk, and Market Design</span>"
-    ]
-  },
-  {
-    "objectID": "ch13_asymmetric_information_risk.html#a-used-car-market-with-hidden-quality",
-    "href": "ch13_asymmetric_information_risk.html#a-used-car-market-with-hidden-quality",
-    "title": "13  Chapter 13: Asymmetric Information, Risk, and Market Design",
-    "section": "13.2 A Used-Car Market with Hidden Quality",
-    "text": "13.2 A Used-Car Market with Hidden Quality\nImagine a market in which sellers know whether a used car is reliable, but buyers cannot observe its condition before purchase. Buyers offer a price based on expected quality across cars offered for sale. Owners of especially reliable cars may reject that pooled price and keep their vehicles. The remaining pool has lower average quality, so buyers reduce their offers again. This feedback can shrink the market or drive high-quality products out of it.\nThis is adverse selection: private information about a characteristic that exists before a contract affects who chooses to participate. It is not the same as a seller’s deliberate fraud; the problem can arise even when everyone behaves legally and rationally.",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Chapter 13: Asymmetric Information, Risk, and Market Design</span>"
-    ]
-  },
-  {
-    "objectID": "ch13_asymmetric_information_risk.html#a-graph-of-pooling-and-market-unraveling",
-    "href": "ch13_asymmetric_information_risk.html#a-graph-of-pooling-and-market-unraveling",
-    "title": "13  Chapter 13: Asymmetric Information, Risk, and Market Design",
-    "section": "13.3 A Graph of Pooling and Market Unraveling",
-    "text": "13.3 A Graph of Pooling and Market Unraveling\nIn a price-quality diagram, put product quality on the horizontal axis and buyers’ willingness to pay on the vertical axis. If quality is hidden, buyers initially offer a pooled price reflecting expected quality. Sellers whose cars are worth more than that price to them exit first. The average quality of cars still offered falls, shifting buyers’ expected willingness to pay downward. A credible warranty, inspection, or reputation can make quality more observable and interrupt this unraveling process.",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Chapter 13: Asymmetric Information, Risk, and Market Design</span>"
-    ]
-  },
-  {
-    "objectID": "ch13_asymmetric_information_risk.html#screening-and-signaling",
-    "href": "ch13_asymmetric_information_risk.html#screening-and-signaling",
-    "title": "13  Chapter 13: Asymmetric Information, Risk, and Market Design",
-    "section": "13.4 Screening and Signaling",
-    "text": "13.4 Screening and Signaling\nScreening is an action by the less-informed party to learn about hidden types. An insurer may ask risk-relevant questions or offer a menu of plans with different premiums and deductibles. Signaling is an action by the informed party intended to credibly reveal type. A warranty may signal seller confidence if it is more costly for a seller of an unreliable product to honor.\nFor a signal to separate types, it must be credible: the cost of sending it should differ across types. A signal everyone can imitate at negligible cost conveys little information. Screening and signaling can improve matching, but they can also exclude people, expose private information, or create administrative costs.",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Chapter 13: Asymmetric Information, Risk, and Market Design</span>"
-    ]
-  },
-  {
-    "objectID": "ch13_asymmetric_information_risk.html#moral-hazard-after-a-contract",
-    "href": "ch13_asymmetric_information_risk.html#moral-hazard-after-a-contract",
-    "title": "13  Chapter 13: Asymmetric Information, Risk, and Market Design",
-    "section": "13.5 Moral Hazard after a Contract",
-    "text": "13.5 Moral Hazard after a Contract\nMoral hazard is a change in behavior after a contract when one party’s action is not fully observable or contractible. Insurance can reduce the cost of a loss to the insured person, which may change prevention effort or use of covered services. The effect is not necessarily fraud: it is a predictable response to changed incentives. Deductibles and co-payments can preserve some incentives to economize, but they also expose risk-averse households to more financial risk and may discourage valuable care.",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Chapter 13: Asymmetric Information, Risk, and Market Design</span>"
-    ]
-  },
-  {
-    "objectID": "ch13_asymmetric_information_risk.html#risk-expected-value-and-expected-utility",
-    "href": "ch13_asymmetric_information_risk.html#risk-expected-value-and-expected-utility",
-    "title": "13  Chapter 13: Asymmetric Information, Risk, and Market Design",
-    "section": "13.6 Risk, Expected Value, and Expected Utility",
-    "text": "13.6 Risk, Expected Value, and Expected Utility\nSuppose a household faces a 10 percent chance of a $1,000 loss and a 90 percent chance of no loss. The expected loss is $100. A risk-neutral person compares premiums with expected monetary loss. A risk-averse person has a concave utility function and may be willing to pay more than the expected loss for insurance, up to the risk premium, because a certain outcome can provide greater utility than a risky outcome with the same expected wealth.\nFor outcomes \\(x_i\\) with probabilities \\(p_i\\), expected value and expected utility are: \\[\\begin{equation}\nE[X]=\\sum_i p_ix_i, \\qquad EU=\\sum_i p_i u(W+x_i).\n\\end{equation}\\] The certainty equivalent (\\(CE\\)) is the certain change in wealth that gives the same utility as the risky prospect. For a gain-risk representation, the risk premium is \\(RP=E[X]-CE\\). The sign and interpretation depend on how gains and losses are represented; the central lesson is that expected dollars and expected utility are different criteria.\n\n\n\n\n\n\nTipFRED Data: Delinquency Is an Outcome, Not a Diagnosis\n\n\n\nFRED series DRALACBS is the Delinquency Rate on All Loans at All Commercial Banks. It is quarterly, seasonally adjusted, and measured in percent; the Q2 2026 observation is 1.42 percent. This aggregate rate can motivate questions about credit risk, but it cannot by itself identify adverse selection, moral hazard, underwriting changes, borrower composition, or macroeconomic shocks as the cause. Identifying those mechanisms requires more detailed evidence and a credible comparison.",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Chapter 13: Asymmetric Information, Risk, and Market Design</span>"
-    ]
-  },
-  {
-    "objectID": "ch13_asymmetric_information_risk.html#contract-design-and-trade-offs",
-    "href": "ch13_asymmetric_information_risk.html#contract-design-and-trade-offs",
-    "title": "13  Chapter 13: Asymmetric Information, Risk, and Market Design",
-    "section": "13.7 Contract Design and Trade-Offs",
-    "text": "13.7 Contract Design and Trade-Offs\nMarkets use warranties, certification, deductibles, co-payments, collateral, audits, and reputation systems to mitigate information problems. Each tool trades off information or incentive benefits against cost, privacy, access, and fairness. A policy that reduces one information problem can create another: extensive screening may improve risk classification while making essential coverage unaffordable to some households.\n\n\n\n\n\n\nNoteClear It Up: Adverse Selection and Moral Hazard Differ by Timing\n\n\n\nAdverse selection concerns hidden characteristics that affect participation before a contract is signed. Moral hazard concerns hidden actions or effort after a contract changes incentives. The same market can experience both, but the diagnosis and remedy differ.",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Chapter 13: Asymmetric Information, Risk, and Market Design</span>"
-    ]
-  },
-  {
-    "objectID": "ch13_asymmetric_information_risk.html#check-your-understanding",
-    "href": "ch13_asymmetric_information_risk.html#check-your-understanding",
-    "title": "13  Chapter 13: Asymmetric Information, Risk, and Market Design",
-    "section": "13.8 Check Your Understanding",
-    "text": "13.8 Check Your Understanding\n\nA buyer cannot distinguish reliable from unreliable sellers before purchase. Which mechanism can cause high-quality sellers to leave the market?\nAn insured driver takes less care after coverage begins. Is this adverse selection or moral hazard, and why?\nFor the 10 percent, $1,000-loss example, calculate expected loss. Does that number determine the maximum premium every risk-averse household will pay?\n\nAnswers: (1) Adverse selection. (2) Moral hazard because the behavior changes after the contract. (3) Expected loss is $100; risk preferences and the risk premium determine willingness to pay beyond it.",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Chapter 13: Asymmetric Information, Risk, and Market Design</span>"
-    ]
-  },
-  {
-    "objectID": "ch14_international_trade.html",
-    "href": "ch14_international_trade.html",
-    "title": "14  Chapter 14: International Trade, Comparative Advantage, and Protectionism",
-    "section": "",
-    "text": "14.1 Comparative Advantage and Free Trade Welfare Mechanics",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Chapter 14: International Trade, Comparative Advantage, and Protectionism</span>"
-    ]
-  },
-  {
-    "objectID": "ch14_international_trade.html#tariffs-and-quotas",
-    "href": "ch14_international_trade.html#tariffs-and-quotas",
-    "title": "14  Chapter 14: International Trade, Comparative Advantage, and Protectionism",
-    "section": "14.2 Tariffs and Quotas",
-    "text": "14.2 Tariffs and Quotas\nA tariff \\(t\\) raises domestic price to \\(P_w + t\\). Consumer surplus falls by area \\(A + B + C + D\\), producer surplus expands by \\(A\\), and government tariff revenue equals \\(C = t \\times \\text{Imports}\\). Total societal deadweight loss equals \\(DWL = B + D\\).",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Chapter 14: International Trade, Comparative Advantage, and Protectionism</span>"
-    ]
-  },
-  {
     "objectID": "ch06_costs_production.html#short-run-production-and-diminishing-marginal-product",
     "href": "ch06_costs_production.html#short-run-production-and-diminishing-marginal-product",
     "title": "6  Chapter 6: The Theory of the Firm: Production and Cost Curves",
@@ -755,6 +337,17 @@
     "crumbs": [
       "Firm Behavior & Market Structures",
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Chapter 6: The Theory of the Firm: Production and Cost Curves</span>"
+    ]
+  },
+  {
+    "objectID": "ch07_perfect_competition.html",
+    "href": "ch07_perfect_competition.html",
+    "title": "7  Chapter 7: Perfect Competition and Long-Run Industry Equilibrium",
+    "section": "",
+    "text": "7.1 Price-Taking Behavior and Short-Run Profit Maximization",
+    "crumbs": [
+      "Firm Behavior & Market Structures",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Chapter 7: Perfect Competition and Long-Run Industry Equilibrium</span>"
     ]
   },
   {
@@ -791,6 +384,17 @@
     ]
   },
   {
+    "objectID": "ch08_monopoly.html",
+    "href": "ch08_monopoly.html",
+    "title": "8  Chapter 8: Monopoly, Market Power, and Price Discrimination",
+    "section": "",
+    "text": "8.1 Barriers to Entry and Monopoly Revenue Mechanics",
+    "crumbs": [
+      "Firm Behavior & Market Structures",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Chapter 8: Monopoly, Market Power, and Price Discrimination</span>"
+    ]
+  },
+  {
     "objectID": "ch08_monopoly.html#barriers-to-entry-and-monopoly-revenue-mechanics",
     "href": "ch08_monopoly.html#barriers-to-entry-and-monopoly-revenue-mechanics",
     "title": "8  Chapter 8: Monopoly, Market Power, and Price Discrimination",
@@ -821,6 +425,17 @@
     "crumbs": [
       "Firm Behavior & Market Structures",
       "<span class='chapter-number'>8</span>  <span class='chapter-title'>Chapter 8: Monopoly, Market Power, and Price Discrimination</span>"
+    ]
+  },
+  {
+    "objectID": "ch09_imperfect_competition_game_theory.html",
+    "href": "ch09_imperfect_competition_game_theory.html",
+    "title": "9  Chapter 9: Monopolistic Competition, Oligopoly, and Game Theory",
+    "section": "",
+    "text": "9.1 Monopolistic Competition and Excess Capacity",
+    "crumbs": [
+      "Firm Behavior & Market Structures",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Chapter 9: Monopolistic Competition, Oligopoly, and Game Theory</span>"
     ]
   },
   {
@@ -857,6 +472,17 @@
     ]
   },
   {
+    "objectID": "ch10_externalities_public_goods.html",
+    "href": "ch10_externalities_public_goods.html",
+    "title": "10  Chapter 10: Externalities, Public Goods, and Common Resources",
+    "section": "",
+    "text": "10.1 Negative and Positive Externalities",
+    "crumbs": [
+      "Market Failures & Factor Markets",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Chapter 10: Externalities, Public Goods, and Common Resources</span>"
+    ]
+  },
+  {
     "objectID": "ch10_externalities_public_goods.html#negative-and-positive-externalities",
     "href": "ch10_externalities_public_goods.html#negative-and-positive-externalities",
     "title": "10  Chapter 10: Externalities, Public Goods, and Common Resources",
@@ -887,6 +513,17 @@
     "crumbs": [
       "Market Failures & Factor Markets",
       "<span class='chapter-number'>10</span>  <span class='chapter-title'>Chapter 10: Externalities, Public Goods, and Common Resources</span>"
+    ]
+  },
+  {
+    "objectID": "ch11_consumer_choice.html",
+    "href": "ch11_consumer_choice.html",
+    "title": "11  Chapter 11: Consumer Choice Theory: Utility and Indifference Curves",
+    "section": "",
+    "text": "11.1 The Budget Constraint and Relative Prices",
+    "crumbs": [
+      "Market Failures & Factor Markets",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Chapter 11: Consumer Choice Theory: Utility and Indifference Curves</span>"
     ]
   },
   {
@@ -923,6 +560,17 @@
     ]
   },
   {
+    "objectID": "ch12_factor_markets.html",
+    "href": "ch12_factor_markets.html",
+    "title": "12  Chapter 12: Factor Markets, Labor Demand, and Wage Determination",
+    "section": "",
+    "text": "12.1 Derived Demand and Marginal Revenue Product of Labor",
+    "crumbs": [
+      "Market Failures & Factor Markets",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Chapter 12: Factor Markets, Labor Demand, and Wage Determination</span>"
+    ]
+  },
+  {
     "objectID": "ch12_factor_markets.html#derived-demand-and-marginal-revenue-product-of-labor",
     "href": "ch12_factor_markets.html#derived-demand-and-marginal-revenue-product-of-labor",
     "title": "12  Chapter 12: Factor Markets, Labor Demand, and Wage Determination",
@@ -953,6 +601,17 @@
     "crumbs": [
       "Market Failures & Factor Markets",
       "<span class='chapter-number'>12</span>  <span class='chapter-title'>Chapter 12: Factor Markets, Labor Demand, and Wage Determination</span>"
+    ]
+  },
+  {
+    "objectID": "ch13_asymmetric_information_risk.html",
+    "href": "ch13_asymmetric_information_risk.html",
+    "title": "13  Chapter 13: Asymmetric Information, Risk, and Market Design",
+    "section": "",
+    "text": "13.1 Adverse Selection, Signaling, and Screening",
+    "crumbs": [
+      "Market Failures & Factor Markets",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Chapter 13: Asymmetric Information, Risk, and Market Design</span>"
     ]
   },
   {
@@ -989,11 +648,22 @@
     ]
   },
   {
-    "objectID": "ch14_international_trade.html#free-trade-welfare-mechanics",
-    "href": "ch14_international_trade.html#free-trade-welfare-mechanics",
+    "objectID": "ch14_international_trade.html",
+    "href": "ch14_international_trade.html",
     "title": "14  Chapter 14: International Trade, Comparative Advantage, and Protectionism",
     "section": "",
-    "text": "1. Conceptual Introduction\nIn Chapter 2, we saw that specialization according to comparative advantage expands consumption beyond domestic production limits. Now we use supply, demand, and surplus analysis to pinpoint who wins and who loses inside a country when it opens its borders to international trade.\nTo determine whether a small open economy becomes an importer or an exporter of a specific good, compare its autarky (no-trade) domestic equilibrium price (\\(P_d\\)) against the prevailing world price (\\(P_w\\)):\n\nImporting Country (\\(P_w &lt; P_d\\)): Foreign producers have a comparative advantage and can supply the good cheaper than domestic firms. Under free trade, the domestic price drops to \\(P_w\\). Domestic consumers cheer—buying more at a lower price and capturing a massive expansion in Consumer Surplus (\\(CS\\)). Domestic producers hurt—cutting production and losing Producer Surplus (\\(PS\\)). However, the gain to consumers strictly exceeds the loss to domestic producers, creating a net gain in Total Social Surplus.\nExporting Country (\\(P_w &gt; P_d\\)): Domestic producers have a comparative advantage and can sell abroad at a higher world price. Under free trade, the domestic price rises to \\(P_w\\). Domestic producers expand output and gain more Producer Surplus than domestic consumers lose in Consumer Surplus—once again increasing net Total Social Surplus.\n\nThis sharp distributional split explains why trade policy is always politically contentious: the gains from free trade are spread thinly across millions of consumers (e.g., saving \\(\\$30\\) on a pair of shoes), whereas the losses are concentrated among specific domestic factories and workers who lobby intensely for protection.\n\n\n2. Visual Representation\nFigure 1 illustrates an importing market where the world price \\(P_w\\) lies below the autarky price \\(P_d\\), expanding total social surplus by the green shaded triangle.\n\n\n\nFigure 1. Welfare Gains from Free Trade (Importing Case). When \\(P_w = \\$40 &lt; P_d = \\$60\\), domestic production falls to \\(10\\) and domestic consumption rises to \\(30\\), generating \\(20\\) units of imports and a net gain in Total Social Surplus (green triangle).\n\n\n\n\n3. Real-World Application: Global Apparel and Consumer Electronics Trade\nWhen U.S. retailers import smartphones, laptops, and apparel from specialized global supply chains at lower world prices, American households save thousands of dollars per year on everyday goods—expanding Consumer Surplus across the entire economy, even as domestic apparel manufacturing employment contracts.\n\n\n4. Mathematical Foundation (Algebra Level)\nAt world price \\(P_w &lt; P_d\\), import volume and net social surplus gain are:\n\\[\n\\text{Imports} = Q_d(P_w) - Q_s(P_w), \\qquad \\Delta TS_{\\text{trade}} = \\frac{1}{2} \\times \\text{Imports} \\times (P_d - P_w)\n\\]\nWorked Problem: In a small country’s market for steel, domestic inverse demand is \\(P_d = 100 - 2Q\\) and domestic inverse supply is \\(P_s = 20 + 2Q\\).\n\nFind the autarky equilibrium price \\(P_d^*\\) and quantity \\(Q_d^*\\).\nSuppose the country opens to free trade at a world price of \\(P_w = \\$40\\) per ton. Calculate domestic quantity supplied, domestic quantity demanded, import volume, and the net gain in Total Social Surplus (\\(\\Delta TS\\)).\n\nStep-by-Step Breakdown:\n\nFind Autarky Equilibrium (\\(P_d^*, Q_d^*\\)): Set demand equal to supply:\n\n\\[\n100 - 2Q = 20 + 2Q \\implies 80 = 4Q \\implies Q_d^* = \\mathbf{20\\text{ tons}}, \\qquad P_d^* = 100 - 2(20) = \\mathbf{\\$60}\n\\]\n\nFind Quantities and Imports at \\(P_w = \\$40\\):\n\n\\[\n40 = 20 + 2Q_s \\implies 2Q_s = 20 \\implies Q_s = \\mathbf{10\\text{ tons produced domestically}}\n\\]\n\\[\n40 = 100 - 2Q_d \\implies 2Q_d = 60 \\implies Q_d = \\mathbf{30\\text{ tons consumed domestically}}\n\\]\n\\[\n\\text{Imports} = Q_d - Q_s = 30 - 10 = \\mathbf{20\\text{ tons}}\n\\]\n\nCalculate Net Social Surplus Gain (\\(\\Delta TS\\)):\n\n\\[\n\\Delta TS = \\frac{1}{2} \\times \\text{Imports} \\times (P_d^* - P_w) = \\frac{1}{2} \\times 20 \\times (\\$60 - \\$40) = 10 \\times \\$20 = \\mathbf{+\\$200}\n\\]\nConclusion: Opening to free trade generates \\(20\\) tons of steel imports and increases national social welfare by \\(+\\$200\\).",
+    "text": "14.1 Comparative Advantage and Free Trade Welfare Mechanics",
+    "crumbs": [
+      "Market Failures & Factor Markets",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Chapter 14: International Trade, Comparative Advantage, and Protectionism</span>"
+    ]
+  },
+  {
+    "objectID": "ch14_international_trade.html#comparative-advantage-and-free-trade-welfare-mechanics",
+    "href": "ch14_international_trade.html#comparative-advantage-and-free-trade-welfare-mechanics",
+    "title": "14  Chapter 14: International Trade, Comparative Advantage, and Protectionism",
+    "section": "",
+    "text": "Conceptual Introduction\nIn Chapter 2, we used the production possibilities frontier (PPF) to show that when countries specialize according to comparative advantage—producing goods at a lower domestic opportunity cost—and trade, total consumption can expand beyond domestic production limits. Now we bring comparative advantage into a single-market supply-and-demand framework to pinpoint who wins and who loses inside a country when it opens its borders to international trade. Throughout our core graphical and algebraic analysis, we assume a small open economy (the country is a price-taker in the world market and cannot alter the global price), linear domestic supply and demand curves, competitive markets, and zero transportation costs (ceteris paribus).\nTo determine whether a small open economy becomes an importer or an exporter of a specific good, compare its autarky (no-trade) domestic equilibrium price (\\(P_A\\)) against the prevailing world price (\\(P_w\\)):\n\nImporting Country (\\(P_w &lt; P_A\\)): Foreign producers have a comparative advantage and can supply the good at a lower opportunity cost than domestic firms. Under free trade, the domestic price drops from \\(P_A\\) to \\(P_w\\). Domestic consumers benefit—buying more at a lower price and capturing a large expansion in Consumer Surplus (\\(CS\\)). Domestic producers are harmed—cutting production and losing Producer Surplus (\\(PS\\)). Crucially, the gain to consumers strictly exceeds the loss to domestic producers, creating a net gain in Total Social Surplus (\\(TS = CS + PS\\)).\nExporting Country (\\(P_w &gt; P_A\\)): Domestic producers have a comparative advantage and can sell abroad at a higher world price. Under free trade, the domestic price rises from \\(P_A\\) to \\(P_w\\). Domestic producers expand output and capture a gain in Producer Surplus that strictly exceeds the loss in Consumer Surplus suffered by domestic buyers—once again generating a positive net gain in Total Social Surplus.\n\nThis sharp distributional split explains why trade policy is perpetually contentious in real-world markets such as global apparel, consumer electronics, and agricultural exports. When households buy smartphones, laptops, and clothing sourced from specialized global supply chains at lower world prices, the gains from free trade are spread thinly across millions of consumers (for example, saving \\(\\$30\\) on a pair of shoes). By contrast, the losses from import competition are concentrated among specific domestic factories and workers, giving import-competing industries a strong incentive to lobby for trade barriers even when free trade expands total national surplus.\n\n\n\n\n\n\nNoteClear It Up: Do Imports Subtract from National Welfare Because Domestic Producers Lose?\n\n\n\nA common misconception is that exports are always good'' for an economy while imports arebad’’ because imports reduce domestic producer surplus in the competing industry. In welfare economics, both exporting and importing raise Total Social Surplus. When a country imports at \\(P_w &lt; P_A\\), domestic consumers gain more surplus than domestic producers lose (\\(\\Delta CS + \\Delta PS = \\Delta TS &gt; 0\\)), and domestic labor and capital are freed to move toward sectors where the country holds a comparative advantage.\n\n\n\n\nVisual Representation\nFigure 1 illustrates an importing market where the world price \\(P_w = \\$40\\) lies below the autarky price \\(P_A = \\$60\\), expanding Total Social Surplus by the shaded teal triangle. Table~\\(\\ref{tab:free_trade_summary}\\) summarizes how both importing and exporting reshape domestic prices and surplus.\n\n\n\nFigure 1. Welfare Gains from Free Trade (Importing Case). When \\(P_w = \\$40 &lt; P_A = \\$60\\), domestic production falls from \\(20\\) to \\(10\\) tons and domestic consumption rises from \\(20\\) to \\(30\\) tons, generating \\(20\\) tons of imports and a net gain in Total Social Surplus (shaded teal triangle).\n\n\n\n\nMathematical Foundation (Algebra-First)\nAssuming linear domestic demand and supply in a small open economy, trade volumes and net social surplus gains are computed directly using triangle areas:\n\\[\n\\text{Importing } (P_w &lt; P_A): \\quad \\text{Imports} = Q_d(P_w) - Q_s(P_w), \\qquad \\Delta TS_{\\text{import}} = \\frac{1}{2} \\times \\text{Imports} \\times (P_A - P_w)\n\\]\n\\[\n\\text{Exporting } (P_w &gt; P_A): \\quad \\text{Exports} = Q_s(P_w) - Q_d(P_w), \\qquad \\Delta TS_{\\text{export}} = \\frac{1}{2} \\times \\text{Exports} \\times (P_w - P_A)\n\\]\n\n\n\n\n\n\nNoteWork It Out 14.1: Free Trade Surplus in a Small Steel Market\n\n\n\nIn a small open economy’s market for steel, domestic inverse demand is \\(P = 100 - 2Q_d\\) and domestic inverse supply is \\(P = 20 + 2Q_s\\), where \\(P\\) is measured in dollars per ton and \\(Q\\) in tons.\n\nFind the autarky equilibrium price \\(P_A\\), quantity \\(Q_A\\), and autarky surplus (\\(CS_A\\), \\(PS_A\\), \\(TS_A\\)).\nSuppose the country opens to free trade at a world price of \\(P_w = \\$40\\) per ton. Calculate domestic quantity supplied, domestic quantity demanded, import volume, \\(\\Delta CS\\), \\(\\Delta PS\\), and the net gain in Total Social Surplus (\\(\\Delta TS\\)).\nExporting Check: What would happen to trade volume and \\(\\Delta TS\\) if the world price were instead \\(P_w = \\$80\\) per ton?\n\nStep-by-Step Solution:\n\nAutarky Equilibrium (\\(P_A, Q_A\\)) and Autarky Surplus: Set inverse demand equal to inverse supply (\\(Q_d = Q_s = Q_A\\)):\n\n\\[\n100 - 2Q_A = 20 + 2Q_A \\implies 80 = 4Q_A \\implies Q_A = \\mathbf{20\\text{ tons}}, \\qquad P_A = 100 - 2(20) = \\mathbf{\\$60}\n\\]\nUsing the vertical intercepts (\\(\\$100\\) for demand and \\(\\$20\\) for supply):\n\\[\nCS_A = \\frac{1}{2}(20)(\\$100 - \\$60) = \\$400, \\qquad PS_A = \\frac{1}{2}(20)(\\$60 - \\$20) = \\$400, \\qquad TS_A = \\mathbf{\\$800}\n\\]\n\nImporting Equilibrium at \\(P_w = \\$40\\):\n\n\\[\n40 = 20 + 2Q_s \\implies 2Q_s = 20 \\implies Q_s = \\mathbf{10\\text{ tons produced domestically}}\n\\]\n\\[\n40 = 100 - 2Q_d \\implies 2Q_d = 60 \\implies Q_d = \\mathbf{30\\text{ tons consumed domestically}}\n\\]\n\\[\n\\text{Imports} = Q_d - Q_s = 30 - 10 = \\mathbf{20\\text{ tons}}\n\\]\nCompute free-trade Consumer and Producer Surplus:\n\\[\nCS_{\\text{trade}} = \\frac{1}{2}(30)(\\$100 - \\$40) = \\$900 \\implies \\Delta CS = \\$900 - \\$400 = \\mathbf{+\\$500}\n\\]\n\\[\nPS_{\\text{trade}} = \\frac{1}{2}(10)(\\$40 - \\$20) = \\$100 \\implies \\Delta PS = \\$100 - \\$400 = \\mathbf{-\\$300}\n\\]\nVerify Net Social Surplus Gain two ways:\n\\[\n\\Delta TS = \\Delta CS + \\Delta PS = +\\$500 - \\$300 = \\mathbf{+\\$200}\n\\]\n\\[\n\\Delta TS = \\frac{1}{2} \\times \\text{Imports} \\times (P_A - P_w) = \\frac{1}{2} \\times 20 \\times (\\$60 - \\$40) = 10 \\times \\$20 = \\mathbf{+\\$200}\n\\]\n\nExporting Check at \\(P_w = \\$80\\): Since \\(P_w = \\$80 &gt; P_A = \\$60\\), the country becomes an exporter:\n\n\\[\n80 = 20 + 2Q_s \\implies Q_s = 30\\text{ tons}, \\qquad 80 = 100 - 2Q_d \\implies Q_d = 10\\text{ tons}\n\\]\n\\[\n\\text{Exports} = Q_s - Q_d = 30 - 10 = \\mathbf{20\\text{ tons}}\n\\]\nHere \\(CS_{\\text{exp}} = \\frac{1}{2}(10)(100 - 80) = \\$100\\) (\\(\\Delta CS = -\\$300\\)) and \\(PS_{\\text{exp}} = \\frac{1}{2}(30)(80 - 20) = \\$900\\) (\\(\\Delta PS = +\\$500\\)), yielding the exact same net gain \\(\\Delta TS = \\frac{1}{2}(20)(\\$80 - \\$60) = \\mathbf{+\\$200}\\).\nConclusion: Opening to free trade raises national social welfare by \\(+\\$200\\) whether the country imports at \\(\\$40\\) or exports at \\(\\$80\\), though the domestic winners and losers flip between the two cases.\n\n\n\n\n\n\n\n\nNoteOptional Advanced Calculus Extension: Integral Form of Gains from Trade\n\n\n\nNote for Economics Majors and Quantitative Students: For general (possibly nonlinear) domestic demand \\(Q_d(P)\\) and supply \\(Q_s(P)\\), welfare changes under importing (\\(P_w &lt; P_A\\)) are exact definite integrals with respect to price:\n\\[\n\\Delta CS = \\int_{P_w}^{P_A} Q_d(P)\\,dP, \\qquad \\Delta PS = -\\int_{P_w}^{P_A} Q_s(P)\\,dP, \\qquad \\Delta TS = \\int_{P_w}^{P_A} \\bigl[Q_d(P) - Q_s(P)\\bigr]\\,dP.\n\\]\nIn our steel market, inverting the linear curves gives \\(Q_d(P) = 50 - 0.5P\\) and \\(Q_s(P) = 0.5P - 10\\), so import demand is \\(M(P) = Q_d(P) - Q_s(P) = 60 - P\\). Integrating from \\(P_w = 40\\) to \\(P_A = 60\\) confirms our geometric triangle:\n\\[\n\\Delta TS = \\int_{40}^{60} (60 - P)\\,dP = \\left[60P - \\frac{1}{2}P^2\\right]_{40}^{60} = (3{,}600 - 1{,}800) - (2{,}400 - 800) = 1{,}800 - 1{,}600 = +\\$200.\n\\]",
     "crumbs": [
       "Market Failures & Factor Markets",
       "<span class='chapter-number'>14</span>  <span class='chapter-title'>Chapter 14: International Trade, Comparative Advantage, and Protectionism</span>"
@@ -1005,149 +675,6 @@
     "title": "14  Chapter 14: International Trade, Comparative Advantage, and Protectionism",
     "section": "14.2 Tariffs, Import Quotas, and Deadweight Loss",
     "text": "14.2 Tariffs, Import Quotas, and Deadweight Loss\n\nConceptual Introduction\nTo shield domestic industries from foreign competition, governments frequently impose trade barriers—most commonly a tariff (a per-unit or percentage tax levied on imported goods) or an import quota (a legal cap on the physical quantity of a good allowed to enter the country). In our small open economy benchmark, foreign supply at the world price \\(P_w\\) is perfectly elastic, so imposing a per-unit tariff \\(t\\) raises the domestic market price by the full amount of the tariff, from \\(P_w\\) to \\(P_t = P_w + t\\).\nThis price increase triggers four distinct welfare effects relative to free trade, traditionally labeled Areas \\(A, B, C,\\) and \\(D\\):\n\nConsumer Surplus Shrinks by \\(-(A + B + C + D)\\): Domestic buyers pay a higher price (\\(P_w + t\\)) and cut consumption from \\(Q_{d1}\\) to \\(Q_{d2}\\).\nProducer Surplus Expands by \\(+A\\): Protected by the higher domestic price, domestic producers expand output from \\(Q_{s1}\\) to \\(Q_{s2}\\). Area \\(A\\) is a direct transfer from domestic consumers to domestic firms.\nGovernment Tariff Revenue Equals \\(+C = t \\times (Q_{d2} - Q_{s2})\\): The domestic treasury collects \\(t\\) dollars on every imported unit that still crosses the border.\nDeadweight Loss Equals \\(-(B + D)\\): Area \\(B\\) represents production inefficiency (using higher-cost domestic resources to produce units that could have been imported cheaply at \\(P_w\\)), while Area \\(D\\) represents consumption inefficiency (mutually beneficial trades lost when buyers whose willingness to pay exceeds \\(P_w\\) are priced out at \\(P_w + t\\)).\n\nAn import quota restricting imports to the exact same volume (\\(Q_{d2} - Q_{s2}\\)) pushes the domestic price to the same level \\(P_w + t\\) and causes the exact same deadweight loss \\((B + D)\\)—with one critical difference. Instead of generating domestic tax revenue, Area \\(C\\) becomes quota rents captured by whoever holds the valuable import licenses. If licenses are given away to foreign exporters (as under a voluntary export restraint), Area \\(C\\) flows abroad, increasing the importing country’s net welfare loss from \\(B + D\\) to \\(B + C + D\\). In practice, when tariffs or quotas raise the domestic price of intermediate inputs such as steel or solar panels, domestic producers capture Area \\(A\\), while downstream manufacturers—such as automakers, construction firms, and rooftop solar installers—face higher input costs that squeeze margins and raise retail prices.\n\n\n\n\n\n\nNoteClear It Up: Why Tariffs Create Two Deadweight Loss Triangles (\\(B + D\\))\n\n\n\nUnlike a domestic excise tax (which creates a single Harberger deadweight loss triangle), an import tariff creates two separate deadweight loss triangles. Triangle \\(B\\) wastes productive resources by pulling higher-cost domestic suppliers into production above \\(P_w\\), while Triangle \\(D\\) destroys consumer surplus by pricing out domestic buyers who value the good above \\(P_w\\) but below \\(P_w + t\\).\n\n\n\n\nVisual Representation\nFigure 2 illustrates the four welfare regions (\\(A, B, C, D\\)) created when a per-unit tariff of \\(t = \\$10\\) raises the domestic steel price from \\(P_w = \\$40\\) to \\(P_w + t = \\$50\\). Table~\\(\\ref{tab:tariff_vs_quota}\\) compares the welfare incidence of a tariff against an equivalent import quota.\n\n\n\nFigure 2. Welfare Effects of an Import Tariff. A \\(\\$10\\) per-unit tariff raises domestic price from \\(\\$40\\) to \\(\\$50\\), cutting imports from \\(20\\) to \\(10\\) tons. Consumers lose \\(A+B+C+D\\), domestic producers gain \\(A\\), the government collects tariff revenue \\(C\\), and society suffers deadweight loss \\(B+D\\).\n\n\n\n\nMathematical Foundation (Algebra-First)\nUnder a per-unit tariff \\(t\\) raising the domestic price from \\(P_w\\) to \\(P_t = P_w + t\\):\n\\[\n\\text{Area } A = \\frac{Q_{s1} + Q_{s2}}{2} \\times t, \\qquad \\text{Tariff Revenue } (C) = t \\times (Q_{d2} - Q_{s2})\n\\]\n\\[\nDWL = B + D = \\frac{1}{2} t (Q_{s2} - Q_{s1}) + \\frac{1}{2} t (Q_{d1} - Q_{d2}), \\qquad \\Delta CS = -(A + B + C + D)\n\\]\n\n\n\n\n\n\nNoteWork It Out 14.2: Welfare Impact of a $10 Steel Tariff vs. a 10-Ton Quota\n\n\n\nContinuing our steel market (\\(P = 100 - 2Q_d\\), \\(P = 20 + 2Q_s\\), \\(P_w = \\$40\\)), suppose the government imposes a per-unit tariff of \\(t = \\$10\\) per ton, raising the domestic price to \\(P_t = \\$50\\).\n\nCompute post-tariff domestic supply (\\(Q_{s2}\\)), domestic demand (\\(Q_{d2}\\)), and post-tariff imports.\nCalculate Areas \\(A, B, C,\\) and \\(D\\), total Consumer Surplus loss (\\(\\Delta CS\\)), and net Deadweight Loss (\\(DWL\\)).\nHow does net domestic welfare change if the government replaces the tariff with a \\(10\\)-ton import quota and allocates import licenses free of charge to foreign exporters?\n\nStep-by-Step Solution:\n\nPost-Tariff Quantities at \\(P_t = \\$50\\):\n\n\\[\n50 = 20 + 2Q_{s2} \\implies 2Q_{s2} = 30 \\implies Q_{s2} = \\mathbf{15\\text{ tons}}\n\\]\n\\[\n50 = 100 - 2Q_{d2} \\implies 2Q_{d2} = 50 \\implies Q_{d2} = \\mathbf{25\\text{ tons}}\n\\]\nPost-tariff imports fall from \\(20\\) tons down to \\(25 - 15 = \\mathbf{10\\text{ tons}}\\).\n\nCompute Areas \\(A, B, C, D\\) and Verify \\(\\Delta CS\\):\nProducer Surplus Gain (Trapezoid \\(A\\)):\n\n\\[\n\\text{Area } A = \\frac{Q_{s1} + Q_{s2}}{2} \\times t = \\frac{10 + 15}{2} \\times \\$10 = 12.5 \\times \\$10 = \\mathbf{\\$125}\n\\]\n\nGovernment Tariff Revenue (Rectangle \\(C\\)):\n\n\\[\n\\text{Area } C = t \\times \\text{Imports}_{\\text{tariff}} = \\$10 \\times 10 = \\mathbf{\\$100}\n\\]\n\nDeadweight Loss Triangles (\\(B\\) and \\(D\\)):\n\n\\[\n\\text{Area } B = \\frac{1}{2}(15 - 10)(\\$10) = \\mathbf{\\$25}, \\qquad \\text{Area } D = \\frac{1}{2}(30 - 25)(\\$10) = \\mathbf{\\$25}\n\\]\n\\[\nDWL = B + D = \\$25 + \\$25 = \\mathbf{\\$50}\n\\]\n\nCross-Check Consumer Surplus Loss: Summing all four areas gives \\(\\Delta CS = -(\\$125 + \\$25 + \\$100 + \\$25) = \\mathbf{-\\$275}\\). Checking directly against the free-trade consumer surplus (\\(CS_{\\text{trade}} = \\$900\\)):\n\n\\[\nCS_{\\text{tariff}} = \\frac{1}{2}(25)(\\$100 - \\$50) = \\$625 \\implies \\Delta CS = \\$625 - \\$900 = \\mathbf{-\\$275} \\quad \\checkmark\n\\]\n\nEquivalent 10-Ton Quota with Foreign License Holders: Capping imports at \\(10\\) tons holds the domestic price at \\(\\$50\\) and generates the same \\(\\Delta CS = -\\$275\\) and \\(\\Delta PS = +\\$125\\). However, Area \\(C = \\$100\\) is now captured by foreign exporters as quota rents instead of the domestic treasury, widening the domestic nation’s net welfare loss from \\(\\$50\\) to \\(B + C + D = \\mathbf{\\$150}\\).\n\nConclusion: Under the \\(\\$10\\) tariff, domestic consumers lose \\(\\$275\\): \\(\\$125\\) transfers to domestic producers, \\(\\$100\\) goes to government revenue, and \\(\\$50\\) is permanently destroyed as deadweight loss.\n\n\n\n\n\n\n\n\nNoteOptional Advanced Calculus Extension: Optimal Tariff for a Large Country\n\n\n\nNote for Economics Majors and Quantitative Students: While a tariff always lowers national welfare for a small price-taking country (\\(P_w\\) fixed), a large country whose import demand lowers the world price by \\(\\Delta P_w = P_{w0} - P_{w1} &gt; 0\\) gains a terms-of-trade improvement of \\(\\Delta P_w \\times M_t\\). Net national welfare changes by \\(\\Delta W = (\\Delta P_w \\times M_t) - (B + D)\\). Maximizing national welfare by equating domestic marginal benefit \\(P(M) = P_w(1 + \\tau)\\) to the marginal import expenditure \\(\\frac{d}{dM}[P_w(M)M] = P_w\\bigl(1 + \\frac{1}{\\varepsilon_s^*}\\bigr)\\) yields the optimal ad valorem tariff rate:\n\\[\n\\tau^* = \\frac{1}{\\varepsilon_s^*}, \\qquad \\text{where } \\varepsilon_s^* = \\frac{dM}{dP_w}\\frac{P_w}{M} &gt; 0 \\text{ is the foreign export supply elasticity.}\n\\]\nFor a small open economy, \\(\\varepsilon_s^* \\to \\infty\\), confirming \\(\\tau^* = 0\\). Even for a large country, this formula assumes foreign trading partners do not retaliate with counter-tariffs—which in practice typically leaves both nations worse off.",
-    "crumbs": [
-      "Market Failures & Factor Markets",
-      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Chapter 14: International Trade, Comparative Advantage, and Protectionism</span>"
-    ]
-  },
-  {
-    "objectID": "ch02_ppf.html#law-of-increasing-opportunity-cost",
-    "href": "ch02_ppf.html#law-of-increasing-opportunity-cost",
-    "title": "2  Chapter 2: The Production Possibilities Frontier & Gains from Trade",
-    "section": "2.2 Law of Increasing Opportunity Cost",
-    "text": "2.2 Law of Increasing Opportunity Cost\nConcave curvature reflects imperfect factor adaptability. As resources shift toward one sector, inputs progressively less suited to that industry must be utilized, driving opportunity costs upward.",
-    "crumbs": [
-      "Foundations of Market Analysis",
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Chapter 2: The Production Possibilities Frontier & Gains from Trade</span>"
-    ]
-  },
-  {
-    "objectID": "ch02_ppf.html#ricardian-comparative-advantage",
-    "href": "ch02_ppf.html#ricardian-comparative-advantage",
-    "title": "2  Chapter 2: The Production Possibilities Frontier & Gains from Trade",
-    "section": "2.3 Ricardian Comparative Advantage",
-    "text": "2.3 Ricardian Comparative Advantage\nComparative advantage is determined strictly by lower domestic opportunity cost. ::: {.callout-note title=“Terms of Trade Rule”}\nMutually beneficial exchange requires the Terms of Trade (\\(TOT\\)) to settle strictly between both domestic opportunity cost ratios:\n\\[\n\\left|\\frac{\\Delta Y}{\\Delta X}\\right|_{\\text{Region A}} &lt; TOT &lt; \\left|\\frac{\\Delta Y}{\\Delta X}\\right|_{\\text{Region B}}\n\\]\nSpecialization and trade shift the Consumption Possibilities Frontier (\\(CPF\\)) strictly outside the domestic autarky PPF.\n:::",
-    "crumbs": [
-      "Foundations of Market Analysis",
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Chapter 2: The Production Possibilities Frontier & Gains from Trade</span>"
-    ]
-  },
-  {
-    "objectID": "ch03_supply_demand.html#the-nature-of-demand-and-consumer-valuation",
-    "href": "ch03_supply_demand.html#the-nature-of-demand-and-consumer-valuation",
-    "title": "3  Chapter 3: Supply, Demand, and Market Equilibrium",
-    "section": "",
-    "text": "The Substitution Effect: As the price of a good rises, it becomes relatively more expensive compared to alternative goods, incentivizing consumers to substitute toward cheaper alternatives.\nThe Income Effect: A price increase erodes the consumer’s real purchasing power, constraining the total quantity of goods they can afford to purchase.\n\n\n3.1.1 Direct vs. Inverse Demand\nIn empirical economics, demand is specified directly as quantity as a function of price:\n\\[\nQ_d = a - bP \\quad (a &gt; 0, b &gt; 0)\n\\]\nBecause economists traditionally graph price on the vertical axis and quantity on the horizontal axis (following Alfred Marshall), we invert the equation to obtain the Inverse Demand Function:\n\\[\nP = \\frac{a}{b} - \\frac{1}{b}Q_d\n\\]\nHere, \\(\\frac{a}{b}\\) represents the choke price—the price at which quantity demanded drops to exactly zero.",
-    "crumbs": [
-      "Foundations of Market Analysis",
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Chapter 3: Supply, Demand, and Market Equilibrium</span>"
-    ]
-  },
-  {
-    "objectID": "ch03_supply_demand.html#shifts-in-demand-vs.-movements-along-the-demand-curve",
-    "href": "ch03_supply_demand.html#shifts-in-demand-vs.-movements-along-the-demand-curve",
-    "title": "3  Chapter 3: Supply, Demand, and Market Equilibrium",
-    "section": "3.2 Shifts in Demand vs. Movements Along the Demand Curve",
-    "text": "3.2 Shifts in Demand vs. Movements Along the Demand Curve\n\n\n\n\n\n\nNoteCrucial Distinction: Demand vs. Quantity Demanded\n\n\n\n\nMovement Along the Curve (Change in Quantity Demanded): Caused strictly by a change in the good’s own price.\nShift of the Entire Curve (Change in Demand): Caused by changes in non-price determinants, altering quantity demanded at every price level.\n\n\n\n\n3.2.1 Non-Price Determinants of Demand\n\nConsumer Income: For a normal good, demand shifts rightward as income expands (\\(\\varepsilon_I &gt; 0\\)). For an inferior good (such as instant ramen or intercity bus transit), demand shifts leftward as income rises (\\(\\varepsilon_I &lt; 0\\)).\nPrices of Related Goods:\nSubstitutes: An increase in the price of Good \\(Y\\) shifts demand for Good \\(X\\) to the right (\\(\\varepsilon_{xy} &gt; 0\\)).\nComplements: An increase in the price of Good \\(Y\\) shifts demand for Good \\(X\\) to the left (\\(\\varepsilon_{xy} &lt; 0\\)).\nTastes and Preferences: Exogenous shifts in consumer culture, health studies, or advertising.\nBuyer Expectations: Anticipated future price increases prompt consumers to accelerate current purchases, shifting current demand rightward.\nMarket Demographics: An expansion in the population of potential buyers shifts market demand outward.",
-    "crumbs": [
-      "Foundations of Market Analysis",
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Chapter 3: Supply, Demand, and Market Equilibrium</span>"
-    ]
-  },
-  {
-    "objectID": "ch03_supply_demand.html#the-nature-of-supply-and-marginal-opportunity-costs",
-    "href": "ch03_supply_demand.html#the-nature-of-supply-and-marginal-opportunity-costs",
-    "title": "3  Chapter 3: Supply, Demand, and Market Equilibrium",
-    "section": "3.3 The Nature of Supply and Marginal Opportunity Costs",
-    "text": "3.3 The Nature of Supply and Marginal Opportunity Costs\nThe Law of Supply establishes a positive relationship between price and quantity supplied, ceteris paribus:\n\\[\nP \\uparrow \\implies Q_s \\uparrow, \\qquad P \\downarrow \\implies Q_s \\downarrow\n\\]\nSupply slopes upward because production is governed by the Law of Diminishing Marginal Productivity. As firms hire variable factor inputs into fixed plant capacity, the marginal product of labor declines, forcing marginal production costs (\\(MC\\)) to escalate. To cover higher incremental costs, firms require higher market prices.\n\n3.3.1 Linear Supply Formulations\n\\[\nQ_s = c + dP \\iff P = -\\frac{c}{d} + \\frac{1}{d}Q_s \\quad (d &gt; 0)\n\\]\n\n\n3.3.2 Non-Price Determinants of Supply\nSupply shifts when underlying production parameters change:\n\nInput Prices: Wage increases, raw material inflation, or soaring energy costs increase marginal cost, shifting supply leftward.\nTechnological Progress: Cost-reducing manufacturing breakthroughs allow firms to produce more output at each price level, shifting supply rightward.\nGovernment Taxes and Subsidies: An excise tax increases per-unit production cost, shifting supply vertically upward by the tax amount \\(t\\).\nNumber of Active Producers: Industry entry expands market supply; business closures contract it.",
-    "crumbs": [
-      "Foundations of Market Analysis",
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Chapter 3: Supply, Demand, and Market Equilibrium</span>"
-    ]
-  },
-  {
-    "objectID": "ch03_supply_demand.html#market-equilibrium-and-price-discovery",
-    "href": "ch03_supply_demand.html#market-equilibrium-and-price-discovery",
-    "title": "3  Chapter 3: Supply, Demand, and Market Equilibrium",
-    "section": "3.4 Market Equilibrium and Price Discovery",
-    "text": "3.4 Market Equilibrium and Price Discovery\nA competitive market attains equilibrium where quantity demanded equals quantity supplied:\n\\[\nQ_d(P^*) = Q_s(P^*) = Q^*\n\\]\n\n\n\n\n\n\nTipStep-by-Step Algebraic Equilibrium Solution\n\n\n\nConsider a regional agricultural market for specialty roasted coffee beans: \\[Q_d = 500 - 15P, \\qquad Q_s = -100 + 15P\\] 1. Equate \\(Q_d\\) and \\(Q_s\\): \\[500 - 15P = -100 + 15P \\implies 30P = 600 \\implies P^* = \\$20\\] 2. Substitute \\(P^* = \\$20\\) into either direct schedule: \\[Q^* = 500 - 15(20) = 500 - 300 = 200 \\text{ bags}\\] 3. Verify at disequilibrium prices:\n\nIf \\(P = \\$25\\) (Price too high): \\(Q_d = 125\\), \\(Q_s = 275 \\implies \\text{Surplus} = +150\\). Unsold inventory forces price downward.\nIf \\(P = \\$15\\) (Price too low): \\(Q_d = 275\\), \\(Q_s = 125 \\implies \\text{Shortage} = -150\\). Eager buyers bid price upward.",
-    "crumbs": [
-      "Foundations of Market Analysis",
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Chapter 3: Supply, Demand, and Market Equilibrium</span>"
-    ]
-  },
-  {
-    "objectID": "ch03_supply_demand.html#simultaneous-dual-shocks-and-the-indeterminacy-matrix",
-    "href": "ch03_supply_demand.html#simultaneous-dual-shocks-and-the-indeterminacy-matrix",
-    "title": "3  Chapter 3: Supply, Demand, and Market Equilibrium",
-    "section": "3.5 Simultaneous Dual Shocks and the Indeterminacy Matrix",
-    "text": "3.5 Simultaneous Dual Shocks and the Indeterminacy Matrix\nWhen demand and supply shift concurrently, exactly one equilibrium variable (\\(P^*\\) or \\(Q^*\\)) changes unambiguously, while the other is indeterminate without knowing the exact relative magnitudes of the shifts.",
-    "crumbs": [
-      "Foundations of Market Analysis",
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Chapter 3: Supply, Demand, and Market Equilibrium</span>"
-    ]
-  },
-  {
-    "objectID": "ch02_ppf.html#learning-outcomes-and-key-terms",
-    "href": "ch02_ppf.html#learning-outcomes-and-key-terms",
-    "title": "2  Chapter 2: The Production Possibilities Frontier & Gains from Trade",
-    "section": "",
-    "text": "Construct and interpret a Production Possibilities Frontier (PPF) to distinguish productively efficient, inefficient, and unattainable output combinations.\nCalculate opportunity costs from linear equations and discrete production schedules, and explain why imperfect factor adaptability generates the Law of Increasing Opportunity Cost.\nIdentify the drivers of outward PPF shifts (capital accumulation, labor growth, human capital, and technological progress).\nDistinguish absolute advantage from comparative advantage, establish valid Terms of Trade (\\(TOT\\)) bounds, and prove how trade shifts the Consumption Possibilities Frontier (\\(CPF\\)) outside the domestic PPF.\n\n\n\n\n\n\n\n\nTipBring It Home: Why Doesn’t California Grow All Its Own Coffee or Build Every Laptop?\n\n\n\nCalifornia possesses some of the most productive farmland, engineering talent, and venture capital in the world. Technically, California farms could grow coffee beans in climate-controlled greenhouses, and California factories could assemble every smartphone and laptop sold in the state. Yet California imports virtually all of its coffee from Latin America and consumer electronics from East Asia, while exporting almonds, wine, software, and advanced semiconductor designs. The Production Possibilities Frontier and the principle of comparative advantage explain why doing everything yourself—even when you are good at it—makes everyone poorer.",
-    "crumbs": [
-      "Foundations of Market Analysis",
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Chapter 2: The Production Possibilities Frontier & Gains from Trade</span>"
-    ]
-  },
-  {
-    "objectID": "ch02_ppf.html#scarcity-productive-efficiency-and-the-ppf-model",
-    "href": "ch02_ppf.html#scarcity-productive-efficiency-and-the-ppf-model",
-    "title": "2  Chapter 2: The Production Possibilities Frontier & Gains from Trade",
-    "section": "2.1 Scarcity, Productive Efficiency, and the PPF Model",
-    "text": "2.1 Scarcity, Productive Efficiency, and the PPF Model\n\nConceptual Introduction\nIn Chapter 1, we saw how an individual student allocates a fixed weekly budget between two goods. Now we zoom out to an entire economy. Every society faces scarcity: its productive inputs—land and natural resources, labor hours, physical capital (machinery, factories, servers), and entrepreneurial ability—are finite at any moment in time. Because resources are limited, producing more of one good requires diverting inputs away from producing something else. Economists capture this fundamental trade-off with the Production Possibilities Frontier (PPF), a curve showing the maximum combinations of two goods or services an economy can produce when all available resources are fully employed using current technology (holding resource supplies and technology fixed, ceteris paribus).\nThe PPF divides all conceivable production bundles into three distinct zones. Any combination lying on the frontier represents productive efficiency: the economy is squeezing the maximum possible output from its existing inputs, so it is impossible to produce more of one good without giving up some of the other. Any combination lying inside the frontier is attainable but productively inefficient, meaning resources are sitting idle (such as unemployed workers during a recession) or are misallocated across industries. Finally, any combination lying outside the frontier is currently unattainable given existing factor supplies and technology.\nCrucially, reaching the frontier is only half of the economic problem. While every point on the PPF is productively efficient, society must still choose which specific point along the curve best satisfies human wants—a criterion known as allocative efficiency. Moving from one efficient point on the PPF to another requires paying an explicit opportunity cost: the quantity of Good \\(Y\\) that must be forgone to obtain additional units of Good \\(X\\).\n\n\n\n\n\n\nNoteClear It Up: Productive Efficiency vs. Allocative Efficiency\n\n\n\n\nProductive Efficiency means operating on the PPF—producing goods at the lowest possible resource cost without wasting inputs. Every point on the PPF is productively efficient.\nAllocative Efficiency means choosing the single point on the PPF that society values most (where marginal benefit equals marginal cost, \\(MB = MC\\)). An economy producing millions of unwanted cassette tapes at full capacity is productively efficient, yet allocatively inefficient.\n\n\n\n\n\nVisual Representation\nFigure 1 illustrates a simplified linear Production Possibilities Frontier for an economy allocating fixed resources between Electric Vehicles (\\(X\\)) and Grid Battery Packs (\\(Y\\)), under the simplifying assumption that resources are equally adaptable between both industries (generating a constant opportunity cost).\n\n\n\nFigure 1. Linear Production Possibilities Frontier. Point \\(A\\) lies on the frontier and achieves productive efficiency; point \\(U\\) lies inside the frontier with underutilized capacity; point \\(W\\) lies outside the frontier and cannot be reached with current resources.\n\n\n\n\n\n\n\n\nTipReal-World Application: Land and Grid Allocation in California’s Central Valley\n\n\n\nCalifornia’s Central Valley illustrates a concrete PPF trade-off between utility-scale solar power generation and irrigated specialty agriculture (such as almonds, tomatoes, and pistachios). Both activities compete for flat, sun-drenched acreage, senior water allocations, and high-voltage transmission interconnection capacity. During drought years or transmission bottlenecks, idling farmland without installing solar panels leaves the regional economy at an interior point like \\(U\\), forfeiting both farm output and clean electricity. Conversely, converting retired agricultural acreage into solar-plus-storage installations moves the region along its frontier toward higher clean-energy output, whereas simultaneously expanding irrigated acreage and solar capacity beyond available water and grid limits (point \\(W\\)) is physically impossible without new desalination or transmission infrastructure.\n\n\n\n\nMathematical Foundation\nWhen resources are equally suited to producing both goods, the PPF is a straight line with a constant slope. Suppose an economy’s resource constraint between Electric Vehicles (\\(X\\), in thousands) and Battery Packs (\\(Y\\), in thousands) is given by:\n\\[\n2X + Y = 100 \\quad \\Longleftrightarrow \\quad Y = 100 - 2X\n\\]\nHere, the vertical intercept (\\(X = 0 \\implies Y = 100\\)) shows maximum battery production (\\(100\\) thousand packs), and the horizontal intercept (\\(Y = 0 \\implies X = 50\\)) shows maximum vehicle production (\\(50\\) thousand vehicles). The magnitude of the slope measures the constant opportunity cost of producing \\(1\\) additional unit of \\(X\\):\n\\[\n\\text{Opportunity Cost of } 1X = \\left|\\frac{\\Delta Y}{\\Delta X}\\right| = 2 \\text{ battery packs per electric vehicle}\n\\]\n(Equivalently, \\(2\\) thousand battery packs per thousand electric vehicles.) Conversely, gaining \\(1\\) battery pack requires sacrificing \\(\\frac{1}{2} = 0.5\\) electric vehicles.",
-    "crumbs": [
-      "Foundations of Market Analysis",
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Chapter 2: The Production Possibilities Frontier & Gains from Trade</span>"
-    ]
-  },
-  {
-    "objectID": "ch02_ppf.html#the-law-of-increasing-opportunity-cost-and-economic-growth",
-    "href": "ch02_ppf.html#the-law-of-increasing-opportunity-cost-and-economic-growth",
-    "title": "2  Chapter 2: The Production Possibilities Frontier & Gains from Trade",
-    "section": "2.2 The Law of Increasing Opportunity Cost and Economic Growth",
-    "text": "2.2 The Law of Increasing Opportunity Cost and Economic Growth\n\nConceptual Introduction\nWhile a straight-line PPF is useful for building intuition, real-world production frontiers bow outward—meaning they are concave to the origin. This curvature reflects the Law of Increasing Opportunity Cost: as an economy expands production of one good, the opportunity cost of producing each additional unit rises. Why does this happen? Productive resources are not identical; they exhibit imperfect factor adaptability. Certain parcels of land, specialized machines, and worker skill sets are naturally suited to one industry and poorly suited to another.\nWhen an economy begins shifting resources out of Good \\(Y\\) (say, agricultural grain) and into Good \\(X\\) (say, autonomous drones), rational managers first reassign the inputs best adapted to drone manufacturing—such as robotics engineers and precision electronics technicians—while leaving fertile farmland untouched. Initially, drone output rises substantially while grain output barely dips. However, as drone production expands further, the economy must pull in workers and land progressively less suited to aerospace assembly and far more productive in farming, causing the grain sacrificed per additional drone to escalate sharply.\nOver longer time horizons, the PPF is not static. Economic growth occurs when an economy expands its productive capacity, shifting the entire PPF outward so previously unattainable bundles become feasible. Four primary forces drive outward PPF shifts: (1) physical capital accumulation (building new factories, power grids, and computing clusters), (2) labor force growth, (3) human capital investment (education, vocational training, and public health), and (4) technological innovation that raises total factor productivity. Notably, an economy that devotes a larger share of current resources to capital goods rather than immediate consumption will experience faster outward PPF expansion in future years.\n\n\n\n\n\n\nNoteClear It Up: Economic Recovery vs. Long-Run Economic Growth\n\n\n\n\nMoving from Inside the PPF Toward the Frontier represents short-run recovery—putting unemployed workers and idle factories back to work. The economy’s productive capacity has not expanded; utilization has simply improved.\nShifting the Entire PPF Outward represents long-run economic growth—expanding the economy’s maximum productive potential through new capital, a larger or better-trained workforce, or improved technology.\n\n\n\n\n\nVisual Representation\nFigure 2 shows how equal \\(2\\)-thousand-unit increases in drone production (\\(X\\)) require progressively larger sacrifices of grain (\\(Y\\)) along a bowed-out PPF. Figure 3 contrasts a broad outward expansion from economy-wide capital and technology growth with a sector-biased technological breakthrough in Good \\(X\\).\n\n\n\nFigure 2. Law of Increasing Opportunity Cost. Moving from \\(B\\) to \\(C\\) gains \\(2\\) thousand drones at a cost of \\(12\\) thousand tons of grain (\\(6\\) tons per drone), whereas moving from \\(D\\) to \\(E\\) gains \\(2\\) thousand drones at a cost of \\(28\\) thousand tons of grain (\\(14\\) tons per drone).\n\n\n\n\n\nFigure 3. Dynamic Shifts of the Production Possibilities Frontier. Panel (a) shows an economy-wide expansion in resources or general-purpose technology shifting both intercepts outward; Panel (b) shows productivity gains specific to Good \\(X\\) rotating the horizontal intercept outward.\n\n\n\n\n\n\n\n\nTipReal-World Application: AI Data Center Buildout vs. Consumer Electronics and Grid Capacity\n\n\n\nRapid expansion of artificial intelligence infrastructure illustrates both increasing opportunity cost in the short run and outward frontier shifts in the long run. Semiconductor cleanrooms, high-bandwidth memory fabs, and electrical transformers cannot be built overnight. Reallocating existing wafer capacity and electrical engineers from smartphones and automotive chips into AI server clusters initially taps flexible capacity, but pushing further forces manufacturers to cannibalize specialized industrial lines—sharply driving up the opportunity cost of each additional server rack. Over a multi-year horizon, however, constructing new fabrication plants, training electrical engineers, and deploying next-generation chip lithography expands the economy’s overall capacity, shifting \\(\\text{PPF}_0\\) outward to \\(\\text{PPF}_1\\).\n\n\n\n\nMathematical Foundation\nTable~\\(\\ref{tab:increasing_oc}\\) records the discrete production schedule plotted in Figure 2, generated by the concave frontier \\(Y = 100 - X^2\\) for \\(0 \\le X \\le 10\\) (where \\(X\\) is measured in thousands of drones and \\(Y\\) in thousand tons of grain). Over any discrete interval from \\((X_1, Y_1)\\) to \\((X_2, Y_2)\\), the per-unit opportunity cost of Good \\(X\\) is:\n\\[\n\\text{Per-Unit Opportunity Cost of } X = \\left|\\frac{\\Delta Y}{\\Delta X}\\right| = \\frac{|Y_2 - Y_1|}{X_2 - X_1}\n\\]\nBecause both the numerator (\\(\\Delta Y\\), thousand tons) and denominator (\\(\\Delta X\\), thousand drones) are measured in thousands, the factor of \\(1{,}000\\) cancels, giving the opportunity cost directly in tons of grain per drone.",
-    "crumbs": [
-      "Foundations of Market Analysis",
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Chapter 2: The Production Possibilities Frontier & Gains from Trade</span>"
-    ]
-  },
-  {
-    "objectID": "ch02_ppf.html#specialization-ricardian-comparative-advantage-and-gains-from-trade",
-    "href": "ch02_ppf.html#specialization-ricardian-comparative-advantage-and-gains-from-trade",
-    "title": "2  Chapter 2: The Production Possibilities Frontier & Gains from Trade",
-    "section": "2.3 Specialization, Ricardian Comparative Advantage, and Gains from Trade",
-    "text": "2.3 Specialization, Ricardian Comparative Advantage, and Gains from Trade\n\nConceptual Introduction\nIf every household or region tried to produce everything it consumed in isolation—a state economists call autarky—consumption would be strictly trapped on or inside its own domestic PPF. Yet in reality, individuals, regions, and nations specialize in a narrow range of activities and trade for everything else. Economist David Ricardo proved in 1817 that trade creates mutual gains not because one partner is better at everything, but because trading partners differ in their relative opportunity costs.\nTo see why, we must separate two concepts that people frequently confuse. A producer has an absolute advantage in a good if it can produce more total output of that good using the same resources (or the same output using fewer inputs). By contrast, a producer has a comparative advantage in a good if it can produce that good at a lower domestic opportunity cost than its trading partner. Because opportunity cost is a ratio (\\(\\left|\\Delta Y / \\Delta X\\right|\\)), it is mathematically impossible for one producer to have a comparative advantage in both goods unless their domestic opportunity costs are identical.\nWhen each region specializes in the good where it holds a comparative advantage and trades at a mutually agreed exchange price—the Terms of Trade (\\(TOT\\))—both partners can consume combinations of goods that lie strictly outside their domestic PPFs. In graphical terms, specialization and trade pivot a region’s Consumption Possibilities Frontier (\\(CPF\\)) outward above its autarky PPF, generating net welfare gains for both sides. (The standard Ricardian model makes three simplifying assumptions: constant domestic opportunity costs along linear PPFs, full employment of resources in both regions, and zero transportation or tariff costs.)\n\n\n\n\n\n\nNoteClear It Up: Terms of Trade (\\(TOT\\)) Rule & Absolute Advantage Misconception\n\n\n\nMutually beneficial trade occurs if and only if the Terms of Trade (\\(TOT\\), expressed as units of Good \\(Y\\) exchanged per \\(1\\) unit of Good \\(X\\)) settle strictly between both regions’ domestic opportunity costs:\n\\[\n\\left|\\frac{\\Delta Y}{\\Delta X}\\right|_{\\text{Exporter of } X} &lt; TOT &lt; \\left|\\frac{\\Delta Y}{\\Delta X}\\right|_{\\text{Importer of } X}\n\\]\nEven if a high-productivity nation holds an absolute advantage in every single industry (producing more output per worker in both \\(X\\) and \\(Y\\)), it still gains from trade by specializing in the sector where its productivity edge is largest—and therefore its domestic opportunity cost is lowest.\n\n\n\n\nVisual Representation\nFigure 4 illustrates Ricardian specialization and gains from trade between two regions—NorCal and SoCal—producing Microchips (\\(X\\)) and Avocados (\\(Y\\)). By specializing in its comparative-advantage good and trading at \\(TOT = 3\\) million crates of avocados per million microchips, each region reaches a post-trade consumption bundle (\\(T^*\\)) strictly beyond its domestic autarky frontier.\n\n\n\nFigure 4. Ricardian Specialization and the Consumption Possibilities Frontier (\\(CPF\\)). Trading at \\(TOT = 3Y\\text{ per }1X\\) pivots both regions’ Consumption Possibilities Frontiers strictly outside their domestic PPFs, allowing both \\(T^*_N\\) and \\(T^*_S\\) to exceed autarky consumption in both goods.\n\n\n\n\n\n\n\n\nTipReal-World Application: Semiconductor Design vs. Advanced Packaging Supply Chains\n\n\n\nModern semiconductor production splits cleanly along comparative advantage lines. Silicon Valley engineering clusters possess deep ecosystems of chip architects and electronic design automation (EDA) software, giving them a low opportunity cost in logic and AI processor design. Meanwhile, East Asian manufacturing hubs possess dense networks of precision cleanrooms, substrate suppliers, and assembly technicians, giving them a much lower opportunity cost in wafer fabrication and advanced chip packaging. Rather than each region attempting to build an isolated end-to-end supply chain in autarky, firms design chips in California, fabricate and package them abroad, and trade completed processors—expanding global computing power far beyond what either region could achieve alone.\n\n\n\n\nMathematical Foundation\nConsider two regions, NorCal and SoCal, each with fixed annual resources capable of producing Microchips (\\(X\\), in millions) and Avocados (\\(Y\\), in millions) along linear PPFs:\n\nNorCal PPF: \\(Y = 80 - 2X\\) (maximum \\(40\\text{M}\\) chips if \\(Y = 0\\), or \\(80\\text{M}\\) crates of avocados if \\(X = 0\\)).\nSoCal PPF: \\(Y = 120 - 4X\\) (maximum \\(30\\text{M}\\) chips if \\(Y = 0\\), or \\(120\\text{M}\\) crates of avocados if \\(X = 0\\)).\n\n\n\n\n\n\n\nTipBring It Home: Why Specialization Beats Self-Sufficiency\n\n\n\nReturning to our opening question: California does not grow its own coffee or assemble every laptop because doing so would force the state to pull scarce land, water, and engineering talent out of sectors where its comparative advantage is highest. By specializing in high-value agriculture, software, and chip design and trading with partners that have lower relative opportunity costs in coffee cultivation and hardware assembly, California pushes its Consumption Possibilities Frontier outward—obtaining more total goods than autarky could ever deliver.",
-    "crumbs": [
-      "Foundations of Market Analysis",
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Chapter 2: The Production Possibilities Frontier & Gains from Trade</span>"
-    ]
-  },
-  {
-    "objectID": "ch02_ppf.html#check-your-understanding",
-    "href": "ch02_ppf.html#check-your-understanding",
-    "title": "2  Chapter 2: The Production Possibilities Frontier & Gains from Trade",
-    "section": "Check Your Understanding",
-    "text": "Check Your Understanding\n\nConceptual: Explain why an economy operating inside its PPF does not face an opportunity cost when expanding production of both goods simultaneously, whereas an economy operating on its PPF always faces an opportunity cost.\nLinear PPF Analysis: An economy’s PPF between Cloud Servers (\\(X\\)) and Medical Scanners (\\(Y\\)) is given by \\(Y = 60 - 3X\\).\nWhat is the opportunity cost of producing \\(1\\) Cloud Server? What is the opportunity cost of producing \\(1\\) Medical Scanner?\nDetermine whether bundles \\((12, 24)\\), \\((10, 25)\\), and \\((15, 20)\\) are efficient, inefficient, or unattainable.\nComparative Advantage & Trade: Country Alpha can produce either \\(50\\) tons of Steel (\\(X\\)) or \\(100\\) tons of Wheat (\\(Y\\)) along a linear PPF. Country Beta can produce either \\(40\\) tons of Steel (\\(X\\)) or \\(40\\) tons of Wheat (\\(Y\\)) along a linear PPF.\nWhich country has the absolute advantage in Steel? Which has the comparative advantage in Steel?\nState the range of mutually beneficial Terms of Trade (\\(TOT\\)) for \\(1\\) ton of Steel in terms of Wheat.\nIf both countries specialize completely and trade \\(18\\) tons of Steel for \\(27\\) tons of Wheat (\\(TOT = 1.5\\)), calculate each country’s post-trade consumption bundle and compare it to autarky bundles \\(A_{\\text{Alpha}}(15, 70)\\) and \\(A_{\\text{Beta}}(20, 20)\\).\n\n\nWorked Solutions\n\nInside the PPF, idle or misallocated resources exist; putting unemployed inputs to work increases output of both goods without requiring sacrifices elsewhere. On the PPF, all resources are fully and efficiently employed, so expanding one sector requires withdrawing inputs from the other.\n(a) \\(\\text{OC}_{1X} = 3\\) Medical Scanners; \\(\\text{OC}_{1Y} = \\frac{1}{3}\\) Cloud Servers. (b) At \\(X = 12\\), \\(Y_{\\max} = 60 - 3(12) = 24 \\implies (12, 24)\\) is efficient; at \\(X = 10\\), \\(Y_{\\max} = 30 &gt; 25 \\implies (10, 25)\\) is inefficient; at \\(X = 15\\), \\(Y_{\\max} = 15 &lt; 20 \\implies (15, 20)\\) is unattainable.\n(a) Alpha has absolute advantage in both (\\(50 &gt; 40\\) Steel; \\(100 &gt; 40\\) Wheat). Opportunity cost of \\(1\\) Steel: Alpha \\(= \\frac{100}{50} = 2\\) Wheat; Beta \\(= \\frac{40}{40} = 1\\) Wheat. Beta has comparative advantage in Steel (\\(1 &lt; 2\\)), and Alpha has comparative advantage in Wheat (\\(0.5 &lt; 1\\)). (b) \\(1\\text{ ton Wheat} &lt; TOT_{1\\text{ Steel}} &lt; 2\\text{ tons Wheat}\\). (c) Beta specializes in Steel \\((40, 0)\\), exports \\(18\\) Steel for \\(27\\) Wheat, and consumes \\((22, 27)\\)—gaining \\(+2\\) tons of Steel and \\(+7\\) tons of Wheat over autarky \\((20, 20)\\), and lying \\(9\\) tons of Wheat outside Beta’s autarky PPF (\\(Y_{\\text{PPF}}(22) = 40 - 22 = 18 &lt; 27\\)). Alpha specializes in Wheat \\((0, 100)\\), exports \\(27\\) Wheat for \\(18\\) Steel, and consumes \\((18, 73)\\)—gaining \\(+3\\) tons of Steel and \\(+3\\) tons of Wheat over autarky \\((15, 70)\\), and lying \\(9\\) tons of Wheat outside Alpha’s autarky PPF (\\(Y_{\\text{PPF}}(18) = 100 - 2(18) = 64 &lt; 73\\)).",
-    "crumbs": [
-      "Foundations of Market Analysis",
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Chapter 2: The Production Possibilities Frontier & Gains from Trade</span>"
-    ]
-  },
-  {
-    "objectID": "ch14_international_trade.html#comparative-advantage-and-free-trade-welfare-mechanics",
-    "href": "ch14_international_trade.html#comparative-advantage-and-free-trade-welfare-mechanics",
-    "title": "14  Chapter 14: International Trade, Comparative Advantage, and Protectionism",
-    "section": "",
-    "text": "Conceptual Introduction\nIn Chapter 2, we used the production possibilities frontier (PPF) to show that when countries specialize according to comparative advantage—producing goods at a lower domestic opportunity cost—and trade, total consumption can expand beyond domestic production limits. Now we bring comparative advantage into a single-market supply-and-demand framework to pinpoint who wins and who loses inside a country when it opens its borders to international trade. Throughout our core graphical and algebraic analysis, we assume a small open economy (the country is a price-taker in the world market and cannot alter the global price), linear domestic supply and demand curves, competitive markets, and zero transportation costs (ceteris paribus).\nTo determine whether a small open economy becomes an importer or an exporter of a specific good, compare its autarky (no-trade) domestic equilibrium price (\\(P_A\\)) against the prevailing world price (\\(P_w\\)):\n\nImporting Country (\\(P_w &lt; P_A\\)): Foreign producers have a comparative advantage and can supply the good at a lower opportunity cost than domestic firms. Under free trade, the domestic price drops from \\(P_A\\) to \\(P_w\\). Domestic consumers benefit—buying more at a lower price and capturing a large expansion in Consumer Surplus (\\(CS\\)). Domestic producers are harmed—cutting production and losing Producer Surplus (\\(PS\\)). Crucially, the gain to consumers strictly exceeds the loss to domestic producers, creating a net gain in Total Social Surplus (\\(TS = CS + PS\\)).\nExporting Country (\\(P_w &gt; P_A\\)): Domestic producers have a comparative advantage and can sell abroad at a higher world price. Under free trade, the domestic price rises from \\(P_A\\) to \\(P_w\\). Domestic producers expand output and capture a gain in Producer Surplus that strictly exceeds the loss in Consumer Surplus suffered by domestic buyers—once again generating a positive net gain in Total Social Surplus.\n\nThis sharp distributional split explains why trade policy is perpetually contentious in real-world markets such as global apparel, consumer electronics, and agricultural exports. When households buy smartphones, laptops, and clothing sourced from specialized global supply chains at lower world prices, the gains from free trade are spread thinly across millions of consumers (for example, saving \\(\\$30\\) on a pair of shoes). By contrast, the losses from import competition are concentrated among specific domestic factories and workers, giving import-competing industries a strong incentive to lobby for trade barriers even when free trade expands total national surplus.\n\n\n\n\n\n\nNoteClear It Up: Do Imports Subtract from National Welfare Because Domestic Producers Lose?\n\n\n\nA common misconception is that exports are always good'' for an economy while imports arebad’’ because imports reduce domestic producer surplus in the competing industry. In welfare economics, both exporting and importing raise Total Social Surplus. When a country imports at \\(P_w &lt; P_A\\), domestic consumers gain more surplus than domestic producers lose (\\(\\Delta CS + \\Delta PS = \\Delta TS &gt; 0\\)), and domestic labor and capital are freed to move toward sectors where the country holds a comparative advantage.\n\n\n\n\nVisual Representation\nFigure 1 illustrates an importing market where the world price \\(P_w = \\$40\\) lies below the autarky price \\(P_A = \\$60\\), expanding Total Social Surplus by the shaded teal triangle. Table~\\(\\ref{tab:free_trade_summary}\\) summarizes how both importing and exporting reshape domestic prices and surplus.\n\n\n\nFigure 1. Welfare Gains from Free Trade (Importing Case). When \\(P_w = \\$40 &lt; P_A = \\$60\\), domestic production falls from \\(20\\) to \\(10\\) tons and domestic consumption rises from \\(20\\) to \\(30\\) tons, generating \\(20\\) tons of imports and a net gain in Total Social Surplus (shaded teal triangle).\n\n\n\n\nMathematical Foundation (Algebra-First)\nAssuming linear domestic demand and supply in a small open economy, trade volumes and net social surplus gains are computed directly using triangle areas:\n\\[\n\\text{Importing } (P_w &lt; P_A): \\quad \\text{Imports} = Q_d(P_w) - Q_s(P_w), \\qquad \\Delta TS_{\\text{import}} = \\frac{1}{2} \\times \\text{Imports} \\times (P_A - P_w)\n\\]\n\\[\n\\text{Exporting } (P_w &gt; P_A): \\quad \\text{Exports} = Q_s(P_w) - Q_d(P_w), \\qquad \\Delta TS_{\\text{export}} = \\frac{1}{2} \\times \\text{Exports} \\times (P_w - P_A)\n\\]\n\n\n\n\n\n\nNoteWork It Out 14.1: Free Trade Surplus in a Small Steel Market\n\n\n\nIn a small open economy’s market for steel, domestic inverse demand is \\(P = 100 - 2Q_d\\) and domestic inverse supply is \\(P = 20 + 2Q_s\\), where \\(P\\) is measured in dollars per ton and \\(Q\\) in tons.\n\nFind the autarky equilibrium price \\(P_A\\), quantity \\(Q_A\\), and autarky surplus (\\(CS_A\\), \\(PS_A\\), \\(TS_A\\)).\nSuppose the country opens to free trade at a world price of \\(P_w = \\$40\\) per ton. Calculate domestic quantity supplied, domestic quantity demanded, import volume, \\(\\Delta CS\\), \\(\\Delta PS\\), and the net gain in Total Social Surplus (\\(\\Delta TS\\)).\nExporting Check: What would happen to trade volume and \\(\\Delta TS\\) if the world price were instead \\(P_w = \\$80\\) per ton?\n\nStep-by-Step Solution:\n\nAutarky Equilibrium (\\(P_A, Q_A\\)) and Autarky Surplus: Set inverse demand equal to inverse supply (\\(Q_d = Q_s = Q_A\\)):\n\n\\[\n100 - 2Q_A = 20 + 2Q_A \\implies 80 = 4Q_A \\implies Q_A = \\mathbf{20\\text{ tons}}, \\qquad P_A = 100 - 2(20) = \\mathbf{\\$60}\n\\]\nUsing the vertical intercepts (\\(\\$100\\) for demand and \\(\\$20\\) for supply):\n\\[\nCS_A = \\frac{1}{2}(20)(\\$100 - \\$60) = \\$400, \\qquad PS_A = \\frac{1}{2}(20)(\\$60 - \\$20) = \\$400, \\qquad TS_A = \\mathbf{\\$800}\n\\]\n\nImporting Equilibrium at \\(P_w = \\$40\\):\n\n\\[\n40 = 20 + 2Q_s \\implies 2Q_s = 20 \\implies Q_s = \\mathbf{10\\text{ tons produced domestically}}\n\\]\n\\[\n40 = 100 - 2Q_d \\implies 2Q_d = 60 \\implies Q_d = \\mathbf{30\\text{ tons consumed domestically}}\n\\]\n\\[\n\\text{Imports} = Q_d - Q_s = 30 - 10 = \\mathbf{20\\text{ tons}}\n\\]\nCompute free-trade Consumer and Producer Surplus:\n\\[\nCS_{\\text{trade}} = \\frac{1}{2}(30)(\\$100 - \\$40) = \\$900 \\implies \\Delta CS = \\$900 - \\$400 = \\mathbf{+\\$500}\n\\]\n\\[\nPS_{\\text{trade}} = \\frac{1}{2}(10)(\\$40 - \\$20) = \\$100 \\implies \\Delta PS = \\$100 - \\$400 = \\mathbf{-\\$300}\n\\]\nVerify Net Social Surplus Gain two ways:\n\\[\n\\Delta TS = \\Delta CS + \\Delta PS = +\\$500 - \\$300 = \\mathbf{+\\$200}\n\\]\n\\[\n\\Delta TS = \\frac{1}{2} \\times \\text{Imports} \\times (P_A - P_w) = \\frac{1}{2} \\times 20 \\times (\\$60 - \\$40) = 10 \\times \\$20 = \\mathbf{+\\$200}\n\\]\n\nExporting Check at \\(P_w = \\$80\\): Since \\(P_w = \\$80 &gt; P_A = \\$60\\), the country becomes an exporter:\n\n\\[\n80 = 20 + 2Q_s \\implies Q_s = 30\\text{ tons}, \\qquad 80 = 100 - 2Q_d \\implies Q_d = 10\\text{ tons}\n\\]\n\\[\n\\text{Exports} = Q_s - Q_d = 30 - 10 = \\mathbf{20\\text{ tons}}\n\\]\nHere \\(CS_{\\text{exp}} = \\frac{1}{2}(10)(100 - 80) = \\$100\\) (\\(\\Delta CS = -\\$300\\)) and \\(PS_{\\text{exp}} = \\frac{1}{2}(30)(80 - 20) = \\$900\\) (\\(\\Delta PS = +\\$500\\)), yielding the exact same net gain \\(\\Delta TS = \\frac{1}{2}(20)(\\$80 - \\$60) = \\mathbf{+\\$200}\\).\nConclusion: Opening to free trade raises national social welfare by \\(+\\$200\\) whether the country imports at \\(\\$40\\) or exports at \\(\\$80\\), though the domestic winners and losers flip between the two cases.\n\n\n\n\n\n\n\n\nNoteOptional Advanced Calculus Extension: Integral Form of Gains from Trade\n\n\n\nNote for Economics Majors and Quantitative Students: For general (possibly nonlinear) domestic demand \\(Q_d(P)\\) and supply \\(Q_s(P)\\), welfare changes under importing (\\(P_w &lt; P_A\\)) are exact definite integrals with respect to price:\n\\[\n\\Delta CS = \\int_{P_w}^{P_A} Q_d(P)\\,dP, \\qquad \\Delta PS = -\\int_{P_w}^{P_A} Q_s(P)\\,dP, \\qquad \\Delta TS = \\int_{P_w}^{P_A} \\bigl[Q_d(P) - Q_s(P)\\bigr]\\,dP.\n\\]\nIn our steel market, inverting the linear curves gives \\(Q_d(P) = 50 - 0.5P\\) and \\(Q_s(P) = 0.5P - 10\\), so import demand is \\(M(P) = Q_d(P) - Q_s(P) = 60 - P\\). Integrating from \\(P_w = 40\\) to \\(P_A = 60\\) confirms our geometric triangle:\n\\[\n\\Delta TS = \\int_{40}^{60} (60 - P)\\,dP = \\left[60P - \\frac{1}{2}P^2\\right]_{40}^{60} = (3{,}600 - 1{,}800) - (2{,}400 - 800) = 1{,}800 - 1{,}600 = +\\$200.\n\\]",
     "crumbs": [
       "Market Failures & Factor Markets",
       "<span class='chapter-number'>14</span>  <span class='chapter-title'>Chapter 14: International Trade, Comparative Advantage, and Protectionism</span>"

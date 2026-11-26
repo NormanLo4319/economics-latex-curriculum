@@ -61,7 +61,7 @@ MICRO_INDEX = """# Preface {.unnumbered}
 
 Welcome to **Principles of Microeconomics: An Institutional and Social Science Perspective**.
 
-This textbook offers an analytical, empirical approach to microeconomic decision-making, price theory, market structures, and policy evaluation. It is structured around the analytical depth of Eric Chiang (*microeconomics: Principles for a Changing World*) and UC Berkeley Econ 1.
+This textbook offers an analytical, empirical approach to microeconomic decision-making, price theory, market structures, and policy evaluation. It is structured around the analytical depth of Eric Chiang (*microeconomics: Principles for a Changing World*).
 
 Use the left sidebar navigation to explore individual chapters or press `g` to initiate full-text keyword searches across the entire volume.
 """
@@ -118,7 +118,7 @@ MACRO_INDEX = """# Preface {.unnumbered}
 
 Welcome to **Principles of Macroeconomics: An Institutional and Social Science Perspective**.
 
-This volume analyzes aggregate economic performance, national income determination, labor market dynamics, monetary and fiscal policy fraeworks, and international finance. It synthesizes foundational principles from Paul Krugman and Robin Wells (*macroeconomics*) and UC Berkeley Econ 2.
+This volume analyzes aggregate economic performance, national income determination, labor market dynamics, monetary and fiscal policy fraeworks, and international finance. It synthesizes foundational principles from Paul Krugman and Robin Wells (*macroeconomics*).
 
 Use the left navigation sidebars or press `s` to search concepts, models, and equations directly.
 """
